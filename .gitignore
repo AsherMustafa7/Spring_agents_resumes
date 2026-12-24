@@ -5,3 +5,5 @@ __pycache__/
 generated_pdfs/*.pdf
 !generated_pdfs/.gitkeep
 runs/tmp_*
+
+real_dataset_resumes/

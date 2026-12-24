@@ -1,0 +1,1602 @@
+[ {
+  "id" : "gh_jesugq",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 3271,
+  "candidate" : "Jesús Antonio González Quevedo",
+  "compositeScore" : 35,
+  "risk" : "CRITICAL",
+  "verdict" : "HIGH_RISK_TAMPER_OR_FRAUD",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://maps.app.goo.gl/U12Lxq6ALWDSuLdV9"
+  },
+  "redFlags" : [ "PDF Forensics [CRITICAL]: Flagged 2 forensic anomaly(s) across 1 page(s): HIDDEN_WHITE_TEXT, PROMPT_INJECTION. Integrity score reduced to 43/100 (CRITICAL risk).", "Project URL [DEAD_OR_UNREACHABLE]: maps.app.goo.gl (CUSTOM DOMAIN) — HTTP 0 · DEAD OR UNREACHABLE · Authenticity Score: 10/100 (HIGH risk)." ],
+  "consistency" : null,
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 44,
+  "certs" : [ {
+    "name" : "Professional Cloud Developer Certification",
+    "url" : "https://www.credly.com/badges/38bc3947-286b-4fd3-b783-a528abdf5cc0/public_url",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "GCP", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Google Cloud to Jesús Antonio González Quevedo)"
+  }, {
+    "name" : "Associate Cloud Engineer Certification (Expired)",
+    "url" : "https://www.credly.com/badges/c8503d9f-5182-4dc2-bc45-10e01ba297be/public_url",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "GCP", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Google Cloud to Jesús Antonio González Quevedo)"
+  } ],
+  "pubs" : [ ],
+  "xrayScore" : 43,
+  "urlVerdict" : "DEAD_OR_UNREACHABLE",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_Amjadkhan9756",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 5987,
+  "candidate" : "AMJAD KHAN",
+  "compositeScore" : 89,
+  "risk" : "NONE",
+  "verdict" : "VERIFIED_HIGH_INTEGRITY",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "CODING_PROFILE_VERIFICATION", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "Amjadkhan9756",
+    "leetcodeUsername" : "amjadkhan9756",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://post-blogs-ten.vercel.app/dashboard"
+  },
+  "redFlags" : [ ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 92,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub", "LeetCode" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 133,
+      "activeDaysSampled" : 55,
+      "activeWeeksSampled" : 26,
+      "longestWeeklyStreak" : 12,
+      "commitSpanDays" : 232,
+      "consistencyScore" : 100,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "leetcode" : {
+      "platform" : "LeetCode",
+      "activeDaysLast365" : 132,
+      "activeWeeksLast52" : 35,
+      "longestDailyStreak" : 11,
+      "currentStreak" : 0,
+      "totalSubmissionsLastYear" : 230,
+      "consistencyScore" : 84,
+      "cadenceLabel" : "Daily Grinder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 84,
+  "certs" : [ {
+    "name" : "MERN Stack Advanced Training – Vitsoft Solutions Pvt. Ltd. View Certificate",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  } ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "codingScore" : 70,
+  "urlVerdict" : "LIVE_VERIFIED",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_Sagargupta16",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 8861,
+  "candidate" : "Sagar Gupta",
+  "compositeScore" : 81,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "CODING_PROFILE_VERIFICATION", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "Sagargupta16",
+    "leetcodeUsername" : "Sagargupta1610",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://leetcode-rating-predictor.onrender.com/"
+  },
+  "redFlags" : [ "PDF Forensics [MEDIUM]: Flagged 1 forensic anomaly(s) across 2 page(s): METADATA_STUFFING. Integrity score reduced to 88/100 (MEDIUM risk).", "Project URL [DEAD_OR_UNREACHABLE]: leetcode-rating-predictor.onrender.com (PAAS HOSTED) — HTTP 503 · DEAD OR UNREACHABLE · Authenticity Score: 10/100 (HIGH risk).", "Career Timeline: Detected 4 career timeline anomaly(s) across 6 interval(s). Timeline Integrity Score: 0/100 (HIGH risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 95,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub", "LeetCode" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 135,
+      "activeDaysSampled" : 47,
+      "activeWeeksSampled" : 19,
+      "longestWeeklyStreak" : 10,
+      "commitSpanDays" : 226,
+      "consistencyScore" : 100,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "leetcode" : {
+      "platform" : "LeetCode",
+      "activeDaysLast365" : 126,
+      "activeWeeksLast52" : 32,
+      "longestDailyStreak" : 25,
+      "currentStreak" : 3,
+      "totalSubmissionsLastYear" : 214,
+      "consistencyScore" : 89,
+      "cadenceLabel" : "Daily Grinder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 88,
+  "certs" : [ {
+    "name" : "AWS Certified Machine Learning Engineer – Associate",
+    "url" : "https://www.credly.com/badges/d6dc337a-0af5-48f8-b64f-eb2a5925f07b",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "AWS", "Machine Learning", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Amazon Web Services Training and Certification to Sagar Gupta)"
+  }, {
+    "name" : "AWS Certified Developer – Associate",
+    "url" : "https://www.credly.com/badges/be7f9e0a-593a-4544-8dfd-f69f669ec57d",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "AWS", "Docker", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Amazon Web Services Training and Certification to Sagar Gupta)"
+  }, {
+    "name" : "AWS Certified Solutions Architect – Associate",
+    "url" : "https://www.credly.com/badges/591e74ef-f6a8-4b77-82dc-07e06fb8060e",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "AWS", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Amazon Web Services Training and Certification to Sagar Gupta)"
+  }, {
+    "name" : "AWS Certified AI Practitioner",
+    "url" : "https://www.credly.com/badges/e18d2154-e153-40b3-8f39-6684e561396e",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "AWS", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Amazon Web Services Training and Certification to Sagar Gupta)"
+  }, {
+    "name" : "AWS Certified Cloud Practitioner",
+    "url" : "https://www.credly.com/badges/bf8ffb47-284c-4c45-adb8-3df4f807e404",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "AWS", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Amazon Web Services Training and Certification to Sagar Gupta)"
+  } ],
+  "pubs" : [ ],
+  "xrayScore" : 88,
+  "ghAuthScore" : null,
+  "codingScore" : 100,
+  "urlVerdict" : "DEAD_OR_UNREACHABLE",
+  "timelineScore" : 0
+}, {
+  "id" : "gh_clay2113",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 3228,
+  "candidate" : "Nittin",
+  "compositeScore" : 89,
+  "risk" : "NONE",
+  "verdict" : "VERIFIED_HIGH_INTEGRITY",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "CODING_PROFILE_VERIFICATION", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "clay2113",
+    "leetcodeUsername" : "nittins",
+    "codeforcesHandle" : "",
+    "projectUrl" : "",
+    "claimedLeetCodeSolved" : 1500
+  },
+  "redFlags" : [ ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 100,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub", "LeetCode" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 64,
+      "activeDaysSampled" : 24,
+      "activeWeeksSampled" : 15,
+      "longestWeeklyStreak" : 6,
+      "commitSpanDays" : 333,
+      "consistencyScore" : 100,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "leetcode" : {
+      "platform" : "LeetCode",
+      "activeDaysLast365" : 340,
+      "activeWeeksLast52" : 52,
+      "longestDailyStreak" : 327,
+      "currentStreak" : 327,
+      "totalSubmissionsLastYear" : 2966,
+      "consistencyScore" : 100,
+      "cadenceLabel" : "Daily Grinder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 76,
+  "certs" : [ ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "codingScore" : 100,
+  "timelineScore" : 100
+}, {
+  "id" : "gh_lorenzo-carlin",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 2229,
+  "candidate" : "Lorenzo Carlin",
+  "compositeScore" : 76,
+  "risk" : "MEDIUM",
+  "verdict" : "MINOR_FLAGS_DETECTED",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "CODING_PROFILE_VERIFICATION", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "lorenzo-carlin",
+    "leetcodeUsername" : "b5U0aS5PoL",
+    "codeforcesHandle" : "LorenzoC",
+    "projectUrl" : "https://training.olinfo.it/user/LorenzoC"
+  },
+  "redFlags" : [ "GitHub Authorship: cv [BULK_UPLOAD_SUSPECT]: Large codebase (581 KB) uploaded in only 2 commit(s) over 0 day(s)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 51,
+    "ratingTier" : "Moderate Cadence",
+    "platformsMeasured" : [ "GitHub", "LeetCode" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 32,
+      "activeDaysSampled" : 20,
+      "activeWeeksSampled" : 12,
+      "longestWeeklyStreak" : 3,
+      "commitSpanDays" : 284,
+      "consistencyScore" : 94,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "leetcode" : {
+      "platform" : "LeetCode",
+      "activeDaysLast365" : 7,
+      "activeWeeksLast52" : 4,
+      "longestDailyStreak" : 2,
+      "currentStreak" : 0,
+      "totalSubmissionsLastYear" : 31,
+      "consistencyScore" : 8,
+      "cadenceLabel" : "Occasional Solver",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 64,
+  "certs" : [ ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "codingScore" : 77,
+  "urlVerdict" : "LIVE_VERIFIED",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_andregabrielmelo",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 4497,
+  "candidate" : "André Melo",
+  "compositeScore" : 87,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "andregabrielmelo",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://andremelo.me"
+  },
+  "redFlags" : [ "GitHub Authorship: license-plate-detection-yolo [LOW_OWNERSHIP]: Only 2 of 10 sampled commits (20%) were authored by andregabrielmelo.", "Project URL [TEMPLATE_OR_PARKED]: andremelo.me (CUSTOM DOMAIN) — HTTP 200 · TEMPLATE OR PARKED · Authenticity Score: 25/100 (HIGH risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 51,
+    "ratingTier" : "Moderate Cadence",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 87,
+      "activeDaysSampled" : 9,
+      "activeWeeksSampled" : 5,
+      "longestWeeklyStreak" : 2,
+      "commitSpanDays" : 582,
+      "consistencyScore" : 51,
+      "cadenceLabel" : "Active Periodic Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 92,
+  "certs" : [ {
+    "name" : "AWS Academy Graduate - Cloud Foundations - Training Badge",
+    "url" : "https://www.credly.com/badges/e21fe53a-5f3b-4397-a7f9-54e9b9cd3a68/public_url",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "AWS", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Amazon Web Services Training and Certification to André Melo)"
+  }, {
+    "name" : "Red Hat OpenShift Administration I: Operating a Production Cluster (DO180 - RHA) - Ver. 4.18",
+    "url" : "https://www.credly.com/badges/8ca68ff2-da66-4dff-bac6-ea525a101348",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Red Hat to André Melo)"
+  }, {
+    "name" : "Red Hat OpenShift Development I: Introduction to Containers with Podman (DO188 - RHA) - Ver. 4.18",
+    "url" : "https://www.credly.com/badges/0773f2bd-6785-4827-99f0-ac16706db574",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "Docker", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Red Hat to André Melo)"
+  } ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "TEMPLATE_OR_PARKED",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_natesuver",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 2913,
+  "candidate" : "Nathan Suver",
+  "compositeScore" : 84,
+  "risk" : "MEDIUM",
+  "verdict" : "MINOR_FLAGS_DETECTED",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "natesuver",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://www.coursicle.com/ccsu/courses/CS/560/"
+  },
+  "redFlags" : [ "Career Timeline: Detected 2 career timeline anomaly(s) across 8 interval(s). Timeline Integrity Score: 50/100 (MEDIUM risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 76,
+    "ratingTier" : "Consistent Builder",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 27,
+      "activeDaysSampled" : 14,
+      "activeWeeksSampled" : 10,
+      "longestWeeklyStreak" : 2,
+      "commitSpanDays" : 872,
+      "consistencyScore" : 76,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 81,
+  "certs" : [ {
+    "name" : "Certified SAFe® 6 Practitioner (Expired)",
+    "url" : "https://www.credly.com/badges/2f22b5f5-46aa-4890-b1fe-c71afa150ad4/linked_in?t=si0t1v",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by SAFe by Scaled Agile, Inc. to Nathan Suver)"
+  }, {
+    "name" : "Affiliations",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  }, {
+    "name" : "Phi Kappa Phi, Honor Society",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  }, {
+    "name" : "Kappa Mu Epsilon, National Mathematics Honor Society",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  }, {
+    "name" : "DECEMBER 14, 2026 NATHAN SUVER RESUME",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  }, {
+    "name" : "New Haven, CT",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  }, {
+    "name" : "Willimantic, CT",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  }, {
+    "name" : "Docker, Terraform",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  }, {
+    "name" : "New Haven, CT",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  }, {
+    "name" : "Willimantic, CT",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  } ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "LIVE_VERIFIED",
+  "timelineScore" : 50
+}, {
+  "id" : "gh_CodeWithEmad",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 3549,
+  "candidate" : "Emad Ehsanrad",
+  "compositeScore" : 81,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "CodeWithEmad",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://abstract-technology.de/"
+  },
+  "redFlags" : [ "GitHub Authorship: wiki [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by CodeWithEmad.", "Career Timeline: Detected 4 career timeline anomaly(s) across 7 interval(s). Timeline Integrity Score: 0/100 (HIGH risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 86,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 55,
+      "activeDaysSampled" : 16,
+      "activeWeeksSampled" : 12,
+      "longestWeeklyStreak" : 2,
+      "commitSpanDays" : 888,
+      "consistencyScore" : 86,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 87,
+  "certs" : [ {
+    "name" : "LFEL1014: Scaling Cloud Native Applications with KEDA",
+    "url" : "https://www.credly.com/badges/ee840341-b43d-4910-927b-b66827decc11",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "Kubernetes", "Linux", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by The Linux Foundation to Emad Ehsanrad)"
+  }, {
+    "name" : "LangChain, LangGraph, DeepAgents, LangChain Academy",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  }, {
+    "name" : "Introduction to Model Context Protocol, Anthropic",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  }, {
+    "name" : "Rancher and Kubernetes Basics, Rancher Academy",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  }, {
+    "name" : "AWS Cloud Quest: Cloud Practitioner - Training Badge",
+    "url" : "https://www.credly.com/badges/ed1e4a0f-daa1-448d-a060-acb8de1d2ee6",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "AWS", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Amazon Web Services Training and Certification to Emad Ehsanrad)"
+  }, {
+    "name" : "Neo4j Certified Professional, Neo4j Graph Academy",
+    "url" : "",
+    "platform" : "text_only",
+    "status" : "text_only",
+    "skillsProven" : [ ],
+    "detail" : "No verification URL provided"
+  } ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "LIVE_VERIFIED",
+  "timelineScore" : 0
+}, {
+  "id" : "gh_RAVINDRA8008",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 3951,
+  "candidate" : "Ravindra Chowdary Jonnagadla",
+  "compositeScore" : 59,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "RAVINDRA8008",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://lynkzen.in"
+  },
+  "redFlags" : [ "Publication Authorship Fraud [CRITICAL]: Claimed paper 'Geoscience Australia Sample Number: 11085491' exists publicly, but candidate is NOT a listed author.", "Publication Authorship Fraud [CRITICAL]: Claimed paper 'Geoscience Australia Sample Number: 11166870' exists publicly, but candidate is NOT a listed author.", "GitHub Authorship: monid [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by RAVINDRA8008.", "GitHub Authorship: SmartCap-Real-Time-Synchronized-Subtitles-for-Videos [BULK_UPLOAD_SUSPECT]: Large codebase (371 KB) uploaded in only 1 commit(s) over 0 day(s).", "Project URL [DEAD_OR_UNREACHABLE]: lynkzen.in (CUSTOM DOMAIN) — HTTP 0 · DEAD OR UNREACHABLE · Authenticity Score: 10/100 (HIGH risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 64,
+    "ratingTier" : "Consistent Builder",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 65,
+      "activeDaysSampled" : 11,
+      "activeWeeksSampled" : 7,
+      "longestWeeklyStreak" : 3,
+      "commitSpanDays" : 550,
+      "consistencyScore" : 64,
+      "cadenceLabel" : "Active Periodic Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 82,
+  "certs" : [ {
+    "name" : "AWS Certified Cloud Practitioner",
+    "url" : "https://www.credly.com/badges/3dc45737-a240-4ebd-865c-ac932ab9d71c/public_url",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "AWS", "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Amazon Web Services Training and Certification to RAVINDRA CHOWDARY JONNAGADLA)"
+  } ],
+  "pubs" : [ {
+    "title" : "Geoscience Australia Sample Number: 11085491",
+    "doi" : "https://doi.org/10.60494/99pb-0h24",
+    "url" : "https://ieeexplore.ieee.org/document/11085491",
+    "status" : "found_not_author",
+    "resolvedTitle" : "Geoscience Australia Sample Number: 11085491",
+    "venue" : "IGSN ID registration for Geoscience SAMPLES data"
+  }, {
+    "title" : "Geoscience Australia Sample Number: 11166870",
+    "doi" : "https://doi.org/10.60494/2fm3-tj18",
+    "url" : "https://ieeexplore.ieee.org/document/11166870",
+    "status" : "found_not_author",
+    "resolvedTitle" : "Geoscience Australia Sample Number: 11166870",
+    "venue" : "IGSN ID registration for Geoscience SAMPLES data"
+  } ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "DEAD_OR_UNREACHABLE",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_taxiivation-hfp",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 2383,
+  "candidate" : "Danar Tan",
+  "compositeScore" : 85,
+  "risk" : "LOW",
+  "verdict" : "VERIFIED_WITH_MINOR_NOTES",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "taxiivation-hfp",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://alpetuna.github.io/TutorAI-FIT3195/"
+  },
+  "redFlags" : [ "GitHub Authorship: public-wired-bot [BULK_UPLOAD_SUSPECT]: Large codebase (1795 KB) uploaded in only 1 commit(s) over 0 day(s)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 97,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 102,
+      "activeDaysSampled" : 30,
+      "activeWeeksSampled" : 13,
+      "longestWeeklyStreak" : 8,
+      "commitSpanDays" : 97,
+      "consistencyScore" : 97,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 74,
+  "certs" : [ {
+    "name" : "Claude Certified Architect - Foundations",
+    "url" : "https://www.credly.com/badges/d548df6e-ae3e-4cdd-9719-0d6d2d5c4c2f/public_url",
+    "platform" : "credly",
+    "status" : "verified",
+    "skillsProven" : [ "JavaScript" ],
+    "detail" : "Verified live via Credly public badge page (issued by Anthropic to Danar Tan)"
+  } ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "LIVE_VERIFIED",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_Nafiz43",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 5401,
+  "candidate" : "Nafiz Imtiaz Khan",
+  "compositeScore" : 83,
+  "risk" : "LOW",
+  "verdict" : "VERIFIED_WITH_MINOR_NOTES",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "Nafiz43",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://nafiz43.github.io/portfolio/"
+  },
+  "redFlags" : [ "GitHub Authorship: angiography-slr [BULK_UPLOAD_SUSPECT]: Large codebase (3595 KB) uploaded in only 1 commit(s) over 0 day(s).", "Career Timeline: Detected 1 career timeline anomaly(s) across 5 interval(s). Timeline Integrity Score: 85/100 (LOW risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 100,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 137,
+      "activeDaysSampled" : 60,
+      "activeWeeksSampled" : 27,
+      "longestWeeklyStreak" : 5,
+      "commitSpanDays" : 1945,
+      "consistencyScore" : 100,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 71,
+  "certs" : [ {
+    "name" : "3rd runner-up at COVID-19 Combatants Unification Competition, organized by IEEE Bangladesh Chapter [REF]",
+    "url" : "https://drive.google.com/file/d/1LT_F-guyWg8FymJV_-SkfvN2zSMIgKBa/view?usp=sharing",
+    "platform" : "google_drive",
+    "status" : "unverified",
+    "skillsProven" : [ ],
+    "detail" : "Suspected forged certificate PDF: UNSIGNED_INCREMENTAL_EDIT: Certificate PDF contains 2 incremental save revisions without a digital signature"
+  } ],
+  "pubs" : [ {
+    "title" : "Intelligent documentation in medical education: can AI replace manual case logging?",
+    "doi" : "https://doi.org/10.1093/jamiaopen/ooag067",
+    "url" : "https://doi.org/10.1093/jamiaopen/ooag067",
+    "status" : "verified",
+    "resolvedTitle" : "Intelligent documentation in medical education: can AI replace manual case logging?",
+    "venue" : "JAMIA Open"
+  }, {
+    "title" : "",
+    "doi" : "",
+    "url" : "https://ieeexplore.ieee.org/abstract/document/11334666",
+    "status" : "unverified",
+    "resolvedTitle" : "",
+    "venue" : ""
+  }, {
+    "title" : "EvidenceBot: A Privacy-Preserving, Customizable RAG-Based Tool for Enhancing Large Language Model Interactions",
+    "doi" : "https://doi.org/10.1145/3696630.3728607",
+    "url" : "https://dl.acm.org/doi/10.1145/3696630.3728607",
+    "status" : "verified",
+    "resolvedTitle" : "EvidenceBot: A Privacy-Preserving, Customizable RAG-Based Tool for Enhancing Large Language Model Interactions",
+    "venue" : "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)"
+  }, {
+    "title" : "Multi-ecosystem modeling of OSS project sustainability",
+    "doi" : "https://doi.org/10.1016/j.jss.2026.112985",
+    "url" : "https://doi.org/10.1016/j.jss.2026.112985",
+    "status" : "verified",
+    "resolvedTitle" : "Multi-ecosystem modeling of OSS project sustainability",
+    "venue" : "Journal of Systems and Software"
+  }, {
+    "title" : "From Models to Practice: Enhancing OSS Project Sustainability with Evidence-Based Advice",
+    "doi" : "https://doi.org/10.1145/3663529.3663777",
+    "url" : "https://dl.acm.org/doi/abs/10.1145/3663529.3663777",
+    "status" : "verified",
+    "resolvedTitle" : "From Models to Practice: Enhancing OSS Project Sustainability with Evidence-Based Advice",
+    "venue" : "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)"
+  }, {
+    "title" : "RepoWise: A Conversational Framework for Open Source Repository Analysis with Retrieval-Augmented Generation and Structured Analytics",
+    "doi" : "https://doi.org/10.1007/978-3-032-39763-8_16",
+    "url" : "https://link.springer.com/chapter/10.1007/978-3-032-39763-8_16",
+    "status" : "verified",
+    "resolvedTitle" : "RepoWise: A Conversational Framework for Open Source Repository Analysis with Retrieval-Augmented Generation and Structured Analytics",
+    "venue" : "Communications in Computer and Information Science"
+  }, {
+    "title" : "AI Integrated Entertaining and Monitoring System for Daily Care of Elders",
+    "doi" : "https://doi.org/10.1145/3723178.3723221",
+    "url" : "https://doi.org/10.1145/3723178.3723221",
+    "status" : "verified",
+    "resolvedTitle" : "AI Integrated Entertaining and Monitoring System for Daily Care of Elders",
+    "venue" : "International Conference on Computing Advancements (ICCA)"
+  }, {
+    "title" : "Prediction of Cesarean Childbirth using Ensemble Machine Learning Methods",
+    "doi" : "https://doi.org/10.1145/3428757.3429138",
+    "url" : "https://dl.acm.org/doi/10.1145/3428757.3429138",
+    "status" : "verified",
+    "resolvedTitle" : "Prediction of Cesarean Childbirth using Ensemble Machine Learning Methods",
+    "venue" : "International Conference on Information Integration and Web-based Applications & Services (iiWAS)"
+  } ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "LIVE_VERIFIED",
+  "timelineScore" : 85
+}, {
+  "id" : "gh_jmaslak",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 4963,
+  "candidate" : "Joelle Tori Maslak",
+  "compositeScore" : 72,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "jmaslak",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ "Publication Authorship Fraud [CRITICAL]: Claimed paper 'Guidelines for the Creation of Accessible Consent Materials and Procedures: Lessons from Research with Autistic People and People with Intellectual Disability' exists publicly, but candidate is NOT a listed author.", "Publication Authorship Fraud [CRITICAL]: Claimed paper 'Guidelines for the Creation of Accessible Consent Materials and Procedures: Lessons from Research with Autistic People and People with Intellectual Disability' exists publicly, but candidate is NOT a listed author." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 100,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 165,
+      "activeDaysSampled" : 67,
+      "activeWeeksSampled" : 39,
+      "longestWeeklyStreak" : 10,
+      "commitSpanDays" : 3386,
+      "consistencyScore" : 100,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 82,
+  "certs" : [ ],
+  "pubs" : [ {
+    "title" : "Beck, K. B., MacKenziem, K. T., Kirby, A. V., McDonald, K., Moura, I., Breitenfeldt, K., Rutenberg, E., Kumar, T., Mancino, J., Sabatello, M., Roth, S., Nicolaidis, C., & the Working to increase Inclusivity in Research Ethics (WIRE) Consortium. (2026). Guidelines for the Creation of Accessible Consent Materials and Procedures: Lessons from Research with Autistic People and People",
+    "doi" : "https://doi.org/10.1089/aut.2024.0263",
+    "url" : "https://doi.org/10.1089/aut.2024.0263",
+    "status" : "found_not_author",
+    "resolvedTitle" : "Guidelines for the Creation of Accessible Consent Materials and Procedures: Lessons from Research with Autistic People and People with Intellectual Disability",
+    "venue" : "Autism in Adulthood"
+  }, {
+    "title" : "with Intellectual Disability",
+    "doi" : "https://doi.org/10.1089/aut.2024.0263",
+    "url" : "https://doi.org/10.1177/13623613261476381",
+    "status" : "found_not_author",
+    "resolvedTitle" : "Guidelines for the Creation of Accessible Consent Materials and Procedures: Lessons from Research with Autistic People and People with Intellectual Disability",
+    "venue" : "Autism in Adulthood"
+  }, {
+    "title" : "a Participatory, Real-World, Longitudinal Study of Outcomes in Autistic Adults",
+    "doi" : "https://doi.org/10.1177/13623613261476381",
+    "url" : "https://doi.org/10.1002/aur.70374",
+    "status" : "verified",
+    "resolvedTitle" : "Addressing Common Problems in Autism Research: Cohort Development and Sample Description for a Participatory, Real-World, Longitudinal Study of Outcomes in Autistic Adults",
+    "venue" : "Autism"
+  }, {
+    "title" : "LGBTQIA+ Persons After the 2024 US Presidential Election",
+    "doi" : "10.2105/AJPH.2026.308631",
+    "url" : "https://doi.org/10.2105/AJPH.2026.308631",
+    "status" : "unverified",
+    "resolvedTitle" : "",
+    "venue" : ""
+  }, {
+    "title" : "23(8), 2007–2019. Conference Presentations Maslak, J. T. (2026, April). What Feminist Theory & Praxis Says About Internet Networking [Conference presentation]. North Bay Python, Petaluma, CA, USA. Maslak, J. T. (2025, November 23). A neurodivergent career: Making work fit us [Conference keynote]. Kiwi PyCon, Te Whanganui-a-Tara, Aotearoa (Wellington, NZ). Maslak, J. T. (2025, April 27). A neurodivergent career: Making work fit us [Conference presentation]. North Bay Python, Petaluma, CA, USA. Maslak, J. T. (2023, July). How the internet works [Conference session]. The Perl & Raku Conference, Toronto, Canada",
+    "doi" : "https://doi.org/10.1177/1362361319830523",
+    "url" : "https://doi.org/10.5271/sjweh.4221",
+    "status" : "verified",
+    "resolvedTitle" : "The AASPIRE practice-based guidelines for the inclusion of autistic adults in research as co-researchers and study participants",
+    "venue" : "Autism"
+  }, {
+    "title" : "Netflix Accessibility Employee Resource Group Neurodiversity Pod: Founder & Leader 2021",
+    "doi" : "https://doi.org/10.1177/13623613251322082",
+    "url" : "https://doi.org/10.1177/13623613251322082",
+    "status" : "verified",
+    "resolvedTitle" : "Consensus on high-priority outcomes to be used in the evaluation of services for autistic adults: Results from a “CBPR-Nested Delphi Process”",
+    "venue" : "Autism"
+  }, {
+    "title" : "Netflix Trans* Employee Resource Group: ERG Leadership Role 2020",
+    "doi" : "https://doi.org/10.1177/13623613221080813",
+    "url" : "https://doi.org/10.1177/13623613221080813",
+    "status" : "verified",
+    "resolvedTitle" : "“[I] don’t wanna just be like a cog in the machine”: Narratives of autism and skilled employment",
+    "venue" : "Autism"
+  }, {
+    "title" : "Psychometric testing of a set of patient-reported instruments to assess healthcare interventions for autistic adults",
+    "doi" : "https://doi.org/10.1177/1362361320967178",
+    "url" : "https://doi.org/10.1177/1362361320967178",
+    "status" : "verified",
+    "resolvedTitle" : "Psychometric testing of a set of patient-reported instruments to assess healthcare interventions for autistic adults",
+    "venue" : "Autism"
+  }, {
+    "title" : "Development and psychometric testing of the AASPIRE Adult Autism Healthcare Provider Self-Efficacy Scale",
+    "doi" : "https://doi.org/10.1177/1362361320949734",
+    "url" : "https://doi.org/10.1177/1362361320949734",
+    "status" : "verified",
+    "resolvedTitle" : "Development and psychometric testing of the AASPIRE Adult Autism Healthcare Provider Self-Efficacy Scale",
+    "venue" : "Autism"
+  }, {
+    "title" : "Creating Accessible Survey Instruments for Use with Autistic Adults and People with Intellectual Disability: Lessons Learned and Recommendations",
+    "doi" : "https://doi.org/10.1089/aut.2019.0074",
+    "url" : "https://doi.org/10.1089/aut.2019.0074",
+    "status" : "verified",
+    "resolvedTitle" : "Creating Accessible Survey Instruments for Use with Autistic Adults and People with Intellectual Disability: Lessons Learned and Recommendations",
+    "venue" : "Autism in Adulthood"
+  } ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "timelineScore" : 100
+}, {
+  "id" : "gh_RaihanulHaque",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 5562,
+  "candidate" : "Md Raihanul Haque Rahi",
+  "compositeScore" : 56,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "raihanulhaque",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://cortextech.dev/engineer/rahi/"
+  },
+  "redFlags" : [ "Publication Authorship Fraud [CRITICAL]: Claimed paper 'Place and Object Recognition' exists publicly, but candidate is NOT a listed author.", "GitHub Authorship: tva-loki-card [BULK_UPLOAD_SUSPECT]: Large codebase (12004 KB) uploaded in only 3 commit(s) over 0 day(s).", "Career Timeline: Detected 4 career timeline anomaly(s) across 4 interval(s). Timeline Integrity Score: 0/100 (HIGH risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 93,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 87,
+      "activeDaysSampled" : 21,
+      "activeWeeksSampled" : 11,
+      "longestWeeklyStreak" : 4,
+      "commitSpanDays" : 2250,
+      "consistencyScore" : 93,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 80,
+  "certs" : [ ],
+  "pubs" : [ {
+    "title" : "Diet Engine: A real-time food nutrition assistant system for personalized dietary guidance",
+    "doi" : "https://doi.org/10.1016/j.focha.2025.100978",
+    "url" : "https://doi.org/10.1016/j.focha.2025.100978",
+    "status" : "verified",
+    "resolvedTitle" : "Diet Engine: A real-time food nutrition assistant system for personalized dietary guidance",
+    "venue" : "Food Chemistry Advances"
+  }, {
+    "title" : "JAXA Kibo Robot Programming Challenge 2025: 1st place, Bangladesh regional; 4th place globally; programmed Astrobee robots for zero-gravity navigation and AR object recognition aboard the ISS",
+    "doi" : "https://doi.org/10.1007/978-1-4419-1428-6_5267",
+    "url" : "https://doi.org/10.1007/978-1-4419-1428-6_5267",
+    "status" : "found_not_author",
+    "resolvedTitle" : "Place and Object Recognition",
+    "venue" : "Encyclopedia of the Sciences of Learning"
+  }, {
+    "title" : "llama.cpp (ggml-org): Merged a fix that makes llama decode return an error instead of aborting the program on oversized batches (#30523); in review, a vectorized plain-layout CONV 2D DW kernel, 3.3×–13.6× faster on x86 and 1.5×–5.7× on ARM in benchmarks, with bit-identical output across 60 test shapes (#33026)",
+    "doi" : "",
+    "url" : "",
+    "status" : "unverified",
+    "resolvedTitle" : "",
+    "venue" : ""
+  }, {
+    "title" : "Microsoft / VibeVoice: Contributed package-import support to a 40k+ star emotional voice-synthesis repository",
+    "doi" : "",
+    "url" : "",
+    "status" : "unverified",
+    "resolvedTitle" : "",
+    "venue" : ""
+  }, {
+    "title" : "Leadership: Codeforcesrating1280(Pupil);ledRUETcodingclubandtaughtC/C++problem-solvingtofirst-year students; runs Rahi 404 technical YouTube channel",
+    "doi" : "",
+    "url" : "",
+    "status" : "unverified",
+    "resolvedTitle" : "",
+    "venue" : ""
+  } ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "LIVE_VERIFIED",
+  "timelineScore" : 0
+}, {
+  "id" : "gh_jaricthorning",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 1946,
+  "candidate" : "Jaric Thorning",
+  "compositeScore" : 81,
+  "risk" : "NONE",
+  "verdict" : "VERIFIED_HIGH_INTEGRITY",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "jaricthorning",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 54,
+    "ratingTier" : "Moderate Cadence",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 23,
+      "activeDaysSampled" : 8,
+      "activeWeeksSampled" : 6,
+      "longestWeeklyStreak" : 2,
+      "commitSpanDays" : 1081,
+      "consistencyScore" : 54,
+      "cadenceLabel" : "Active Periodic Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 63,
+  "certs" : [ ],
+  "pubs" : [ {
+    "title" : "",
+    "doi" : "",
+    "url" : "https://ieeexplore.ieee.org/document/10376041",
+    "status" : "unverified",
+    "resolvedTitle" : "",
+    "venue" : ""
+  }, {
+    "title" : "Wi-Fi HaLow Internet of Things System on Chip (SoC) in Sub-1 GHz",
+    "doi" : "https://doi.org/10.1109/iscit57293.2023.10376041",
+    "url" : "https://doi.org/10.1109/ISCIT57293.2023.10376041",
+    "status" : "verified",
+    "resolvedTitle" : "Wi-Fi HaLow Internet of Things System on Chip (SoC) in Sub-1 GHz",
+    "venue" : "International Symposium on Communications and Information Technologies"
+  } ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "timelineScore" : 100
+}, {
+  "id" : "gh_aspenjjohnson",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 3169,
+  "candidate" : "Aspen Johnson",
+  "compositeScore" : 85,
+  "risk" : "LOW",
+  "verdict" : "VERIFIED_WITH_MINOR_NOTES",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "aspenjjohnson",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://www.aspenjohnson.info"
+  },
+  "redFlags" : [ "GitHub Authorship: deep-learning-papers [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by aspenjjohnson.", "GitHub Authorship: CC-Me-Planner [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by aspenjjohnson." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 97,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 49,
+      "activeDaysSampled" : 25,
+      "activeWeeksSampled" : 16,
+      "longestWeeklyStreak" : 4,
+      "commitSpanDays" : 302,
+      "consistencyScore" : 97,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 85,
+  "certs" : [ ],
+  "pubs" : [ {
+    "title" : "An empirical application of improved gradient scaling for score-driven volatility filters",
+    "doi" : "https://doi.org/10.1080/13504851.2025.2606928",
+    "url" : "https://doi.org/10.1080/13504851.2025.2606928",
+    "status" : "verified",
+    "resolvedTitle" : "An empirical application of improved gradient scaling for score-driven volatility filters",
+    "venue" : "Applied Economics Letters"
+  } ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "LIVE_VERIFIED",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_skycypherxo",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 8206,
+  "candidate" : "AISHNAVI OTI",
+  "compositeScore" : 81,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "skycypherxo",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://skycypherxo.github.io/Portfolio/"
+  },
+  "redFlags" : [ "GitHub Authorship: brave-browser [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by skycypherxo.", "Project URL [TEMPLATE_OR_PARKED]: skycypherxo.github.io (PAAS HOSTED) — HTTP 200 · TEMPLATE OR PARKED · Authenticity Score: 25/100 (HIGH risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 87,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 44,
+      "activeDaysSampled" : 17,
+      "activeWeeksSampled" : 14,
+      "longestWeeklyStreak" : 2,
+      "commitSpanDays" : 929,
+      "consistencyScore" : 87,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 77,
+  "certs" : [ {
+    "name" : "Government of Maharashtra [Certificate] Nov 2024 –",
+    "url" : "https://drive.google.com/file/d/1qbBfanYD9CQLAFl07efEwsPnJ0FCqHbV/view?usp=drive_link",
+    "platform" : "google_drive",
+    "status" : "doc_checked",
+    "skillsProven" : [ ],
+    "detail" : "Internship/experience certificate & candidate name confirmed via private OCR (no public issuer API)"
+  }, {
+    "name" : "DHL (Dalsey, Hillblom and Lynn) [Certificate] Jun 2024 –",
+    "url" : "https://drive.google.com/file/d/1dtPS6S_dDL82myHAHvV0trkt0f50VSxs/view?usp=drive_link",
+    "platform" : "google_drive",
+    "status" : "unverified",
+    "skillsProven" : [ ],
+    "detail" : "Suspected forged certificate PDF: UNSIGNED_INCREMENTAL_EDIT: Certificate PDF contains 2 incremental save revisions without a digital signature"
+  }, {
+    "name" : "NeedForCode 3.0 Hackathon – Winner [Certificate], Mumbai",
+    "url" : "https://drive.google.com/file/d/1QR37vOQbHarbMVUUH1puT4XijyL6CXyl/view?usp=drive_link",
+    "platform" : "google_drive",
+    "status" : "manual_review",
+    "skillsProven" : [ ],
+    "detail" : "Self-hosted Google Drive file is not a direct PDF (image or Drive preview) — manual visual check recommended"
+  }, {
+    "name" : "Codeissance – First Runner-Up [Certificate], Mumbai",
+    "url" : "https://drive.google.com/file/d/1RGGVdqPzF1qS2lTrbA7_dj5S3q346h4I/view?usp=drive_link",
+    "platform" : "google_drive",
+    "status" : "manual_review",
+    "skillsProven" : [ ],
+    "detail" : "Self-hosted Google Drive file is not a direct PDF (image or Drive preview) — manual visual check recommended"
+  }, {
+    "name" : "AI Challenge – Second Place [Certificate], Mumbai",
+    "url" : "https://drive.google.com/file/d/1w0XUHqwf17X3AeM54GCIYUw1k6YuKAd6/view?usp=drive_link",
+    "platform" : "google_drive",
+    "status" : "manual_review",
+    "skillsProven" : [ ],
+    "detail" : "Self-hosted Google Drive file is not a direct PDF (image or Drive preview) — manual visual check recommended"
+  }, {
+    "name" : "Served as a mentor and judge at HowdyHack [Certificate], at Texas A&M University, providing technical guidance",
+    "url" : "https://drive.google.com/file/d/15t7s3g9MYVU-aK6izg-KOnawcDHqbYJP/view?usp=sharing",
+    "platform" : "google_drive",
+    "status" : "doc_checked",
+    "skillsProven" : [ ],
+    "detail" : "Document text & candidate name confirmed via private OCR sidecar"
+  }, {
+    "name" : "Volunteered with InAmigos Foundation [Certificate] supporting education access and outreach benefiting 50+ stu",
+    "url" : "https://drive.google.com/file/d/1Kmgj9lRByNkx7EB3o7pfIt0a6cJ9eTru/view?usp=drive_link",
+    "platform" : "google_drive",
+    "status" : "unverified",
+    "skillsProven" : [ ],
+    "detail" : "Suspected forged certificate PDF: UNSIGNED_INCREMENTAL_EDIT: Certificate PDF contains 2 incremental save revisions without a digital signature"
+  } ],
+  "pubs" : [ {
+    "title" : "Forecasting the Species of Major Contagious Viruses Through Deep Learning and Data Wrangling Methodology",
+    "doi" : "https://doi.org/10.1504/ijcast.2026.10080014",
+    "url" : "https://doi.org/10.21203/rs.3.rs-6486257/v1",
+    "status" : "verified",
+    "resolvedTitle" : "Forecasting the Species of Major Contagious Viruses Through Deep Learning and Data Wrangling Methodology",
+    "venue" : "International Journal of Complexity in Applied Science and Technology"
+  } ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "TEMPLATE_OR_PARKED",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_markhedleyjones",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 8529,
+  "candidate" : "Mark Hedley Jones PhD",
+  "compositeScore" : 88,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "markhedleyjones",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://markhedleyjones.com/"
+  },
+  "redFlags" : [ "Project URL [DEAD_OR_UNREACHABLE]: markhedleyjones.com (CUSTOM DOMAIN) — HTTP 0 · DEAD OR UNREACHABLE · Authenticity Score: 10/100 (HIGH risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 97,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 82,
+      "activeDaysSampled" : 22,
+      "activeWeeksSampled" : 18,
+      "longestWeeklyStreak" : 4,
+      "commitSpanDays" : 4881,
+      "consistencyScore" : 97,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 88,
+  "certs" : [ ],
+  "pubs" : [ {
+    "title" : "Robotic kiwifruit harvesting using machine vision, convolutional neural networks, and robotic arms",
+    "doi" : "https://doi.org/10.1016/j.biosystemseng.2019.03.007",
+    "url" : "https://doi.org/10.1016/j.biosystemseng.2019.03.007",
+    "status" : "verified",
+    "resolvedTitle" : "Robotic kiwifruit harvesting using machine vision, convolutional neural networks, and robotic arms",
+    "venue" : "Biosystems Engineering"
+  }, {
+    "title" : "Design and testing of a heavy-duty platform for autonomous navigation in kiwifruit orchards",
+    "doi" : "https://doi.org/10.1016/j.biosystemseng.2019.08.019",
+    "url" : "https://doi.org/10.1016/j.biosystemseng.2019.08.019",
+    "status" : "verified",
+    "resolvedTitle" : "Design and testing of a heavy-duty platform for autonomous navigation in kiwifruit orchards",
+    "venue" : "Biosystems Engineering"
+  }, {
+    "title" : "Improvements to and large‐scale evaluation of a robotic kiwifruit harvester",
+    "doi" : "https://doi.org/10.1002/rob.21890",
+    "url" : "https://doi.org/10.1002/rob.21890",
+    "status" : "verified",
+    "resolvedTitle" : "Improvements to and large‐scale evaluation of a robotic kiwifruit harvester",
+    "venue" : "Journal of Field Robotics"
+  }, {
+    "title" : "Autonomous pollination of individual kiwifruit flowers: Toward a robotic kiwifruit pollinator",
+    "doi" : "https://doi.org/10.1002/rob.21861",
+    "url" : "https://doi.org/10.1002/rob.21861",
+    "status" : "verified",
+    "resolvedTitle" : "Autonomous pollination of individual kiwifruit flowers: Toward a robotic kiwifruit pollinator",
+    "venue" : "Journal of Field Robotics"
+  }, {
+    "title" : "Scaling of Electrode-Electrolyte Interface Model Parameters In Phosphate Buffered Saline",
+    "doi" : "https://doi.org/10.1109/tbcas.2014.2333759",
+    "url" : "https://doi.org/10.1109/TBCAS.2014.2333759",
+    "status" : "verified",
+    "resolvedTitle" : "Scaling of Electrode-Electrolyte Interface Model Parameters In Phosphate Buffered Saline",
+    "venue" : "IEEE Transactions on Biomedical Circuits and Systems"
+  }, {
+    "title" : "An Electrically Driven, Computer Controlled Robotics Platform For Orchard Use",
+    "doi" : "https://doi.org/10.5281/zenodo.1002305",
+    "url" : "https://doi.org/10.5281/zenodo.1002306",
+    "status" : "verified",
+    "resolvedTitle" : "An Electrically Driven, Computer Controlled Robotics Platform For Orchard Use",
+    "venue" : "Zenodo (CERN European Organization for Nuclear Research)"
+  }, {
+    "title" : "Design study of a thermocouple power sensor as a monolithic fin-line",
+    "doi" : "https://doi.org/10.1109/arftg77.2011.6034554",
+    "url" : "https://doi.org/10.1109/ARFTG77.2011.6034554",
+    "status" : "verified",
+    "resolvedTitle" : "Design study of a thermocouple power sensor as a monolithic fin-line",
+    "venue" : "ARFTG Microwave Measurement Conference"
+  } ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "DEAD_OR_UNREACHABLE",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_chinmoy567",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 5255,
+  "candidate" : "CHINMOY SARKAR",
+  "compositeScore" : 87,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "chinmoy567",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://cms-demo-susg.onrender.com"
+  },
+  "redFlags" : [ "Project URL [DEAD_OR_UNREACHABLE]: cms-demo-susg.onrender.com (PAAS HOSTED) — HTTP 429 · DEAD OR UNREACHABLE · Authenticity Score: 10/100 (HIGH risk).", "Career Timeline: Detected 1 career timeline anomaly(s) across 3 interval(s). Timeline Integrity Score: 85/100 (LOW risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 46,
+    "ratingTier" : "Moderate Cadence",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 164,
+      "activeDaysSampled" : 9,
+      "activeWeeksSampled" : 5,
+      "longestWeeklyStreak" : 2,
+      "commitSpanDays" : 82,
+      "consistencyScore" : 46,
+      "cadenceLabel" : "Active Periodic Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 87,
+  "certs" : [ ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "DEAD_OR_UNREACHABLE",
+  "timelineScore" : 85
+}, {
+  "id" : "gh_Tsoris",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 4641,
+  "candidate" : "Timothy Sorisa",
+  "compositeScore" : 83,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "tsoris",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://tims-devfolio.vercel.app/"
+  },
+  "redFlags" : [ "Project URL [TEMPLATE_OR_PARKED]: tims-devfolio.vercel.app (PAAS HOSTED) — HTTP 200 · TEMPLATE OR PARKED · Authenticity Score: 25/100 (HIGH risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 100,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 111,
+      "activeDaysSampled" : 31,
+      "activeWeeksSampled" : 17,
+      "longestWeeklyStreak" : 8,
+      "commitSpanDays" : 482,
+      "consistencyScore" : 100,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 72,
+  "certs" : [ ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "TEMPLATE_OR_PARKED",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_sap586",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 8579,
+  "candidate" : "NY",
+  "compositeScore" : 86,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "sap586",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://sap586.github.io/Resume/"
+  },
+  "redFlags" : [ "Project URL [DEAD_OR_UNREACHABLE]: sap586.github.io (PAAS HOSTED) — HTTP 0 · DEAD OR UNREACHABLE · Authenticity Score: 10/100 (HIGH risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 89,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 72,
+      "activeDaysSampled" : 31,
+      "activeWeeksSampled" : 9,
+      "longestWeeklyStreak" : 8,
+      "commitSpanDays" : 3310,
+      "consistencyScore" : 89,
+      "cadenceLabel" : "Active Periodic Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 85,
+  "certs" : [ ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "DEAD_OR_UNREACHABLE",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_rushhiii",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 2431,
+  "candidate" : "Tirth Patel",
+  "compositeScore" : 87,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "rushhiii",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://scriptablehub.vercel.app"
+  },
+  "redFlags" : [ "Project URL [TEMPLATE_OR_PARKED]: scriptablehub.vercel.app (PAAS HOSTED) — HTTP 200 · TEMPLATE OR PARKED · Authenticity Score: 25/100 (HIGH risk)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 97,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 172,
+      "activeDaysSampled" : 29,
+      "activeWeeksSampled" : 16,
+      "longestWeeklyStreak" : 4,
+      "commitSpanDays" : 535,
+      "consistencyScore" : 97,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 78,
+  "certs" : [ ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "TEMPLATE_OR_PARKED",
+  "timelineScore" : 100
+}, {
+  "id" : "gh_ryusudol",
+  "source" : "github_real_pdf",
+  "ok" : true,
+  "elapsedMs" : 9251,
+  "candidate" : "SUHYEON YU",
+  "compositeScore" : 66,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "ryusudol",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://gnueaj.github.io/Machine-Unlearning-Comparator/"
+  },
+  "redFlags" : [ "Publication Authorship Fraud [CRITICAL]: Claimed paper 'Lee, Woo Hwan' exists publicly, but candidate is NOT a listed author.", "GitHub Authorship: translations [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by ryusudol." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 100,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 81,
+      "activeDaysSampled" : 25,
+      "activeWeeksSampled" : 12,
+      "longestWeeklyStreak" : 6,
+      "commitSpanDays" : 322,
+      "consistencyScore" : 100,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 78,
+  "certs" : [ ],
+  "pubs" : [ {
+    "title" : "J. Lee, S. Yu, Y. Jang, S. S. Woo, J. Jo",
+    "doi" : "https://doi.org/10.1093/benz/9780199773787.article.b00106533",
+    "url" : "https://doi.org/10.1093/benz/9780199773787.article.b00106533",
+    "status" : "found_not_author",
+    "resolvedTitle" : "Lee, Woo Hwan",
+    "venue" : "Benezit Dictionary of Artists"
+  } ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "LIVE_VERIFIED",
+  "timelineScore" : 100
+}, {
+  "id" : "florex_00253",
+  "source" : "florex_resume_corpus",
+  "ok" : true,
+  "elapsedMs" : 397,
+  "candidate" : "",
+  "compositeScore" : 15,
+  "risk" : "LOW",
+  "verdict" : "INSUFFICIENT_PUBLIC_EVIDENCE",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ ],
+  "consistency" : null,
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 13,
+  "certs" : [ ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "timelineScore" : 100
+}, {
+  "id" : "florex_00131",
+  "source" : "florex_resume_corpus",
+  "ok" : true,
+  "elapsedMs" : 1556,
+  "candidate" : "",
+  "compositeScore" : 78,
+  "risk" : "MEDIUM",
+  "verdict" : "MINOR_FLAGS_DETECTED",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "Kruneet",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://www.ubs.com/"
+  },
+  "redFlags" : [ "GitHub Authorship: Sentiment-Analysis [BULK_UPLOAD_SUSPECT]: Large codebase (300 KB) uploaded in only 2 commit(s) over 0 day(s).", "GitHub Authorship: Artificial-Intelligence [BULK_UPLOAD_SUSPECT]: Large codebase (727 KB) uploaded in only 2 commit(s) over 0 day(s).", "GitHub Authorship: MySQL-with-JDBC [BULK_UPLOAD_SUSPECT]: Large codebase (960 KB) uploaded in only 3 commit(s) over 0 day(s)." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 64,
+    "ratingTier" : "Consistent Builder",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 25,
+      "activeDaysSampled" : 10,
+      "activeWeeksSampled" : 8,
+      "longestWeeklyStreak" : 2,
+      "commitSpanDays" : 182,
+      "consistencyScore" : 64,
+      "cadenceLabel" : "Active Periodic Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 73,
+  "certs" : [ ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "urlVerdict" : "LIVE_VERIFIED",
+  "timelineScore" : 100
+}, {
+  "id" : "florex_00725",
+  "source" : "florex_resume_corpus",
+  "ok" : true,
+  "elapsedMs" : 6652,
+  "candidate" : "format data for entry into RightFax server ?",
+  "compositeScore" : 42,
+  "risk" : "CRITICAL",
+  "verdict" : "HIGH_RISK_TAMPER_OR_FRAUD",
+  "modulesRun" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "Hsien-HsiuLiao",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ "GitHub Identity Mismatch [HIGH]: Claimed GitHub profile '@Hsien-HsiuLiao' is publicly registered to 'Hsien-Hsiu', which does not match resume candidate 'format data for entry into RightFax server ?' — GitHub-derived trust discounted.", "GitHub Authorship: near-zero-to-hero-nft-tutorial [LOW_OWNERSHIP]: Only 3 of 30 sampled commits (10%) were authored by Hsien-HsiuLiao.", "GitHub Authorship: near-api-rest-server [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by Hsien-HsiuLiao.", "GitHub Authorship: DevOps-Portfolio [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by Hsien-HsiuLiao.", "GitHub Authorship: NCD.L1.sample--thanks [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by Hsien-HsiuLiao.", "GitHub Authorship: triton.one-yellowstone-vixen [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by Hsien-HsiuLiao.", "GitHub Authorship: anchor [UNMODIFIED_FORK]: Forked repository with 1 original commit(s) by Hsien-HsiuLiao." ],
+  "consistency" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 28,
+    "ratingTier" : "Sporadic Activity",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 4,
+      "activeDaysSampled" : 2,
+      "activeWeeksSampled" : 2,
+      "longestWeeklyStreak" : 1,
+      "commitSpanDays" : 1106,
+      "consistencyScore" : 28,
+      "cadenceLabel" : "Light Public Cadence",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  },
+  "minorCoreScore" : null,
+  "proEnhancedCoreScore" : 59,
+  "certs" : [ ],
+  "pubs" : [ ],
+  "xrayScore" : 100,
+  "ghAuthScore" : null,
+  "timelineScore" : 100
+} ]

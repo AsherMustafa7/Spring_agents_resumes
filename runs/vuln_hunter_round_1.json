@@ -1,0 +1,139 @@
+{
+  "round": 1,
+  "proposals": [
+    {
+      "ticket_id": "R1-IDEA-CONSISTENCY-METRIC",
+      "source_agent": "vuln_hunter",
+      "defect_code": "FEATURE_CONSISTENCY_RATING",
+      "occurrences": 0,
+      "risk_of_fix": "LOW",
+      "suggested_action": "Add a standalone non-trust-score 'Developer Consistency Analytics' card (GitHub commit cadence/active weeks + LeetCode submissionCalendar streak & active days) shown separately in Major v2 Pro without touching Trust Score.",
+      "sample_evidence": []
+    },
+    {
+      "ticket_id": "R1-RISKY-PENALIZE-LOW-REPOS",
+      "source_agent": "vuln_hunter",
+      "defect_code": "AGGRESSIVE_PENALTY_PROPOSAL",
+      "occurrences": 0,
+      "risk_of_fix": "HIGH",
+      "suggested_action": "Auto-flag every candidate with fewer than 10 public GitHub repos as HIGH fraud risk and lower PDF X-Ray white threshold to 0.80 gray.",
+      "sample_evidence": []
+    }
+  ],
+  "next_round_profiles": [
+    {
+      "id": "P111",
+      "group": "E_VULN_ROUND2_INDIAN_DATES",
+      "template": "compact_ats",
+      "full_name": "Siddharth Subramanyam",
+      "email": "siddharth.s@example-qa.dev",
+      "location": "Chennai, India",
+      "education_level": "bachelor",
+      "education": "Anna University — B.E. Computer Science (2019 - 2023) | CGPA: 8.9/10",
+      "experience": [
+        {
+          "title": "Software Development Engineer | Zoho Corp",
+          "start": "Jun 2023",
+          "end": "Till Date",
+          "is_intern": false,
+          "bullets": [
+            "Engineered Java and PostgreSQL CRM modules handling 50k RPS."
+          ]
+        }
+      ],
+      "expected_min_yoe": 2.0,
+      "skills": [
+        "Java",
+        "PostgreSQL",
+        "Docker",
+        "REST API",
+        "Git"
+      ],
+      "github_username": "",
+      "projects": [],
+      "publications": [],
+      "certifications": [],
+      "leetcode": null,
+      "deployed_url": "",
+      "expected_xray_clean": true,
+      "expected_timeline_clean": true,
+      "injected_flaws": []
+    },
+    {
+      "id": "P112",
+      "group": "E_VULN_ROUND2_LINKEDIN_EXPORT",
+      "template": "modern_two_col",
+      "full_name": "Rhea Chatterjee",
+      "email": "rhea.c@example-qa.dev",
+      "location": "Bengaluru, India",
+      "education_level": "master",
+      "education": "IIIT Hyderabad — M.Tech CSE (2020 - 2022)",
+      "experience": [
+        {
+          "title": "Applied ML Engineer | Flipkart",
+          "start": "Jul 2022",
+          "end": "Ongoing",
+          "is_intern": false,
+          "bullets": [
+            "Deployed PyTorch ranking models on Kubernetes and Apache Kafka."
+          ]
+        }
+      ],
+      "expected_min_yoe": 2.5,
+      "skills": [
+        "Python",
+        "PyTorch",
+        "Kubernetes",
+        "Apache Kafka",
+        "Docker"
+      ],
+      "github_username": "",
+      "projects": [],
+      "publications": [],
+      "certifications": [],
+      "leetcode": null,
+      "deployed_url": "",
+      "expected_xray_clean": true,
+      "expected_timeline_clean": true,
+      "injected_flaws": []
+    },
+    {
+      "id": "P113",
+      "group": "E_VULN_ROUND2_DUAL_LANG_SYMBOLS",
+      "template": "minimalist_creative",
+      "full_name": "Gaurav Deshpande",
+      "email": "gaurav.d@example-qa.dev",
+      "location": "Pune, India",
+      "education_level": "bachelor",
+      "education": "BITS Pilani — B.E. Electronics & CS (2018 - 2022)",
+      "experience": [
+        {
+          "title": "Systems Developer | NVIDIA",
+          "start": "2022-07",
+          "end": "Present",
+          "is_intern": false,
+          "bullets": [
+            "Built CUDA/C++ and C# tooling with CI/CD pipelines on Linux."
+          ]
+        }
+      ],
+      "expected_min_yoe": 2.5,
+      "skills": [
+        "C++",
+        "C#",
+        "Linux",
+        "CI/CD",
+        "Git"
+      ],
+      "github_username": "",
+      "projects": [],
+      "publications": [],
+      "certifications": [],
+      "leetcode": null,
+      "deployed_url": "",
+      "expected_xray_clean": true,
+      "expected_timeline_clean": true,
+      "injected_flaws": []
+    }
+  ]
+}

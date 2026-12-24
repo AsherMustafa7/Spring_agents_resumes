@@ -1,0 +1,9 @@
+{
+  "round": 1,
+  "total_resumes": 103,
+  "clean_pass_count": 103,
+  "clean_pass_rate_pct": 100.0,
+  "total_defects": 0,
+  "defect_summary": {},
+  "examples_by_code": {}
+}

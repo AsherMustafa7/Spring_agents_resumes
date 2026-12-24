@@ -1,0 +1,6207 @@
+[
+  {
+    "id": "P001",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "classic_latex",
+    "full_name": "Angela Fan",
+    "email": "angela.fan.1@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "master",
+    "education": "Meta (United States) — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Meta (United States)",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Large Language Models for Software Engineering: Survey and Open Problems at IEEE/ACM International Conference on Software Engineering: Future of Software Engineering (ICSE-FoSE).",
+          "Engineered reproducible experimental pipelines using Git, Python, SQL."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "huihuifan",
+    "projects": [
+      {
+        "name": "RBM-CS51",
+        "url": "https://github.com/huihuifan/RBM-CS51",
+        "description": "Neural Network Implementation",
+        "language": "TeX",
+        "stars": 3,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "Large Language Models for Software Engineering: Survey and Open Problems",
+        "doi": "10.1109/icse-fose59343.2023.00008",
+        "url": "https://doi.org/10.1109/icse-fose59343.2023.00008",
+        "author_name": "Angela Fan",
+        "institution": "Meta (United States)",
+        "venue": "IEEE/ACM International Conference on Software Engineering: Future of Software Engineering (ICSE-FoSE)",
+        "year": 2023
+      }
+    ],
+    "certifications": [],
+    "leetcode": {
+      "username": "neal_wu",
+      "solved": 253,
+      "url": "https://leetcode.com/u/neal_wu/"
+    },
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P002",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "compact_ats",
+    "full_name": "Quanjun Zhang",
+    "email": "quanjun.zhang.2@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "master",
+    "education": "Nanjing University — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Nanjing University",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on A survey on large language models for software engineering at Science China Information Sciences.",
+          "Engineered reproducible experimental pipelines using Java, Git, Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "esdeci",
+    "projects": [
+      {
+        "name": "Test-gshop",
+        "url": "https://github.com/esdeci/Test-gshop",
+        "description": "复现该项目",
+        "language": "Vue",
+        "stars": 0,
+        "topics": []
+      },
+      {
+        "name": "gshopAtguiguVue",
+        "url": "https://github.com/esdeci/gshopAtguiguVue",
+        "description": "前台Vue架构的尚硅谷gshop项目",
+        "language": "Vue",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "A survey on large language models for software engineering",
+        "doi": "10.1007/s11432-025-4670-0",
+        "url": "https://doi.org/10.1007/s11432-025-4670-0",
+        "author_name": "Quanjun Zhang",
+        "institution": "Nanjing University",
+        "venue": "Science China Information Sciences",
+        "year": 2026
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P003",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "modern_two_col",
+    "full_name": "Liu Jun-wei",
+    "email": "liu.jun.wei.3@example-qa.dev",
+    "location": "Morocco - Casa Lbayda <3",
+    "education_level": "master",
+    "education": "Fudan University — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Fudan University",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Large Language Model-Based Agents for Software Engineering: A Survey at ACM Transactions on Software Engineering and Methodology.",
+          "Engineered reproducible experimental pipelines using Python, Android, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "Android",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "Mohammedcha",
+    "projects": [
+      {
+        "name": "gplay-scraper",
+        "url": "https://github.com/Mohammedcha/gplay-scraper",
+        "description": "GPlay Scraper is a powerful Python Google Play scraper library for extracting comprehensive app data from the Google Play Store. Scrape Google Play Store apps t",
+        "language": "Python",
+        "stars": 314,
+        "topics": [
+          "android",
+          "app-analytics",
+          "crawler",
+          "google",
+          "google-play"
+        ]
+      },
+      {
+        "name": "mohammedcha",
+        "url": "https://github.com/Mohammedcha/mohammedcha",
+        "description": "Implemented mohammedcha using Python with modular architecture.",
+        "language": "",
+        "stars": 13,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "Large Language Model-Based Agents for Software Engineering: A Survey",
+        "doi": "10.1145/3796507",
+        "url": "https://doi.org/10.1145/3796507",
+        "author_name": "Liu Jun-wei",
+        "institution": "Fudan University",
+        "venue": "ACM Transactions on Software Engineering and Methodology",
+        "year": 2026
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://mohammedcha.github.io/gplay-scraper/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P004",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "classic_latex",
+    "full_name": "Xinyi Hou",
+    "email": "xinyi.hou.4@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "Huazhong University of Science and Technology — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Huazhong University of Science and Technology",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Large Language Models for Software Engineering: A Systematic Literature Rev at ACM Transactions on Software Engineering and Methodology.",
+          "Engineered reproducible experimental pipelines using Git, Python, SQL."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "xinyi-hou",
+    "projects": [],
+    "publications": [
+      {
+        "title": "Large Language Models for Software Engineering: A Systematic Literature Review",
+        "doi": "10.1145/3695988",
+        "url": "https://doi.org/10.1145/3695988",
+        "author_name": "Xinyi Hou",
+        "institution": "Huazhong University of Science and Technology",
+        "venue": "ACM Transactions on Software Engineering and Methodology",
+        "year": 2024
+      }
+    ],
+    "certifications": [],
+    "leetcode": {
+      "username": "StefanPochmann",
+      "solved": 932,
+      "url": "https://leetcode.com/u/StefanPochmann/"
+    },
+    "deployed_url": "https://xinyi-hou.github.io/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P005",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "classic_latex",
+    "full_name": "Zibin Zheng",
+    "email": "zibin.zheng.5@example-qa.dev",
+    "location": "Colombo, Sri Lanka",
+    "education_level": "bachelor",
+    "education": "Sun Yat-sen University — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Sun Yat-sen University",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Towards an understanding of large language models in software engineering t at Empirical Software Engineering.",
+          "Engineered reproducible experimental pipelines using Python, CSS, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "CSS",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "nuuuwan",
+    "projects": [
+      {
+        "name": "lk_distance",
+        "url": "https://github.com/nuuuwan/lk_distance",
+        "description": "Implemented lk_distance using Python with modular architecture.",
+        "language": "Python",
+        "stars": 0,
+        "topics": []
+      },
+      {
+        "name": "lk_dmc_vis",
+        "url": "https://github.com/nuuuwan/lk_dmc_vis",
+        "description": "Implemented lk_dmc_vis using Python with modular architecture.",
+        "language": "Python",
+        "stars": 27,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "Towards an understanding of large language models in software engineering tasks",
+        "doi": "10.1007/s10664-024-10602-0",
+        "url": "https://doi.org/10.1007/s10664-024-10602-0",
+        "author_name": "Zibin Zheng",
+        "institution": "Sun Yat-sen University",
+        "venue": "Empirical Software Engineering",
+        "year": 2024
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://www.nuwan.org/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P006",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "minimalist_creative",
+    "full_name": "Cuiyun Gao",
+    "email": "cuiyun.gao.6@example-qa.dev",
+    "location": "Shenzhen, China",
+    "education_level": "master",
+    "education": "Harbin Institute of Technology — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Harbin Institute of Technology",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on The Current Challenges of Software Engineering in the Era of Large Language at ACM Transactions on Software Engineering and Methodology.",
+          "Engineered reproducible experimental pipelines using Java, HTML, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "HTML",
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "cuiyungao",
+    "projects": [
+      {
+        "name": "JavaCodeExamples",
+        "url": "https://github.com/cuiyungao/JavaCodeExamples",
+        "description": "Implemented JavaCodeExamples using Java with modular architecture.",
+        "language": "Java",
+        "stars": 29,
+        "topics": []
+      },
+      {
+        "name": "cuiyungao.github.io",
+        "url": "https://github.com/cuiyungao/cuiyungao.github.io",
+        "description": "Implemented cuiyungao.github.io using HTML with modular architecture.",
+        "language": "HTML",
+        "stars": 1,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "The Current Challenges of Software Engineering in the Era of Large Language Models",
+        "doi": "10.1145/3712005",
+        "url": "https://doi.org/10.1145/3712005",
+        "author_name": "Cuiyun Gao",
+        "institution": "Harbin Institute of Technology",
+        "venue": "ACM Transactions on Software Engineering and Methodology",
+        "year": 2025
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P007",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "classic_latex",
+    "full_name": "Lenz Belzner",
+    "email": "lenz.belzner.7@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "master",
+    "education": "Technische Hochschule Ingolstadt — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Technische Hochschule Ingolstadt",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Large Language Model Assisted Software Engineering: Prospects, Challenges,  at Lecture Notes in Computer Science.",
+          "Engineered reproducible experimental pipelines using Python, Git, SQL."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "lenzbelzner",
+    "projects": [
+      {
+        "name": "doolp",
+        "url": "https://github.com/lenzbelzner/doolp",
+        "description": "Multiagent Coordination with Distributed Online Open Loop Planning",
+        "language": "Python",
+        "stars": 1,
+        "topics": []
+      },
+      {
+        "name": "llm-software-engineering",
+        "url": "https://github.com/lenzbelzner/llm-software-engineering",
+        "description": "Exploring Large Language Models for Software Engineering",
+        "language": "Python",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "Large Language Model Assisted Software Engineering: Prospects, Challenges, and a Case Study",
+        "doi": "10.1007/978-3-031-46002-9_23",
+        "url": "https://doi.org/10.1007/978-3-031-46002-9_23",
+        "author_name": "Lenz Belzner",
+        "institution": "Technische Hochschule Ingolstadt",
+        "venue": "Lecture Notes in Computer Science",
+        "year": 2023
+      }
+    ],
+    "certifications": [],
+    "leetcode": {
+      "username": "tourist",
+      "solved": 4,
+      "url": "https://leetcode.com/u/tourist/"
+    },
+    "deployed_url": "https://getzenai.com/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P008",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "modern_two_col",
+    "full_name": "Ting Zhang",
+    "email": "ting.zhang.8@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "master",
+    "education": "Singapore Management University — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Singapore Management University",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Revisiting Sentiment Analysis for Software Engineering in the Era of Large  at ACM Transactions on Software Engineering and Methodology.",
+          "Engineered reproducible experimental pipelines using Java, Git, Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "happygirlzt",
+    "projects": [
+      {
+        "name": "JavaAlgorithms",
+        "url": "https://github.com/happygirlzt/JavaAlgorithms",
+        "description": "Implementation of important data structures and algorithms in Java.",
+        "language": "Java",
+        "stars": 40,
+        "topics": []
+      },
+      {
+        "name": "algorithm-illustrations",
+        "url": "https://github.com/happygirlzt/algorithm-illustrations",
+        "description": "The illustrations from the YouTube channel: happygirlzt.",
+        "language": "",
+        "stars": 355,
+        "topics": [
+          "algorithms-and-data-structures",
+          "interview-preparation",
+          "java"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "Revisiting Sentiment Analysis for Software Engineering in the Era of Large Language Models",
+        "doi": "10.1145/3697009",
+        "url": "https://doi.org/10.1145/3697009",
+        "author_name": "Ting Zhang",
+        "institution": "Singapore Management University",
+        "venue": "ACM Transactions on Software Engineering and Methodology",
+        "year": 2025
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://www.youtube.com/c/happygirlzt",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P009",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "classic_latex",
+    "full_name": "Nadia Salem",
+    "email": "nadia.salem.9@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "University of Jordan — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | University of Jordan",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on A survey on the application of large language models in software engineerin at Computer Research and Modeling.",
+          "Engineered reproducible experimental pipelines using Python, JavaScript, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "nadiasalem-dev",
+    "projects": [
+      {
+        "name": "neurotech-python",
+        "url": "https://github.com/nadiasalem-dev/neurotech-python",
+        "description": "Implemented neurotech-python using Python with modular architecture.",
+        "language": "Python",
+        "stars": 0,
+        "topics": []
+      },
+      {
+        "name": "Thank-You-Project",
+        "url": "https://github.com/nadiasalem-dev/Thank-You-Project",
+        "description": "Implemented Thank-You-Project using JavaScript with modular architecture.",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "A survey on the application of large language models in software engineering",
+        "doi": "10.20537/2076-7633-2024-16-7-1715-1726",
+        "url": "https://doi.org/10.20537/2076-7633-2024-16-7-1715-1726",
+        "author_name": "Nadia Salem",
+        "institution": "University of Jordan",
+        "venue": "Computer Research and Modeling",
+        "year": 2024
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P010",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "modern_two_col",
+    "full_name": "Van-Viet Nguyen",
+    "email": "van.viet.nguyen.10@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "Thai Nguyen University of Information and Communication Technology — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Thai Nguyen University of Information and Communication Technology",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Large language models in software engineering: A systematic review and visi at Journal of Education For Sustainable Innovation.",
+          "Engineered reproducible experimental pipelines using Python, Android, C#."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "Android",
+      "C#",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "admknight",
+    "projects": [
+      {
+        "name": "CloudstreamExtensions",
+        "url": "https://github.com/admknight/CloudstreamExtensions",
+        "description": "Automatically updated CloudStream plugins & extensions mega repository with package checks, deduplication, custom providers and health monitoring.",
+        "language": "Python",
+        "stars": 13,
+        "topics": [
+          "android",
+          "cloudstream",
+          "cloudstream-extensions",
+          "cloudstream-plugin",
+          "cloudstream-plugins"
+        ]
+      },
+      {
+        "name": "Halodrop",
+        "url": "https://github.com/admknight/Halodrop",
+        "description": "Implemented Halodrop using C# with modular architecture.",
+        "language": "C#",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "Large language models in software engineering: A systematic review and vision",
+        "doi": "10.56916/jesi.v2i2.968",
+        "url": "https://doi.org/10.56916/jesi.v2i2.968",
+        "author_name": "Van-Viet Nguyen",
+        "institution": "Thai Nguyen University of Information and Communication Technology",
+        "venue": "Journal of Education For Sustainable Innovation",
+        "year": 2024
+      }
+    ],
+    "certifications": [],
+    "leetcode": {
+      "username": "benq",
+      "solved": 1,
+      "url": "https://leetcode.com/u/benq/"
+    },
+    "deployed_url": "https://admknight.github.io/CloudstreamExtensions/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P011",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "minimalist_creative",
+    "full_name": "İpek Özkaya",
+    "email": "i.pek.zkaya.11@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "master",
+    "education": "Software Engineering Institute — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Software Engineering Institute",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Application of Large Language Models to Software Engineering Tasks: Opportu at IEEE Software.",
+          "Engineered reproducible experimental pipelines using Python, JavaScript, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "MaestroOfAutomation",
+    "projects": [
+      {
+        "name": "AntidetectBrowserSolution",
+        "url": "https://github.com/MaestroOfAutomation/AntidetectBrowserSolution",
+        "description": "Free antidetect browser with AI automation. To sites, your profiles are different computers, each with its own proxy, cookies and extensions. An AI agent does y",
+        "language": "Python",
+        "stars": 70,
+        "topics": [
+          "ai-automation",
+          "ai-browser",
+          "anti-detect",
+          "anti-detect-browser",
+          "antidetect"
+        ]
+      },
+      {
+        "name": "turnstile_bypass",
+        "url": "https://github.com/MaestroOfAutomation/turnstile_bypass",
+        "description": "Cloudflare turnstile bypass example using Camoufox",
+        "language": "Python",
+        "stars": 34,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "Application of Large Language Models to Software Engineering Tasks: Opportunities, Risks, and Implications",
+        "doi": "10.1109/ms.2023.3248401",
+        "url": "https://doi.org/10.1109/ms.2023.3248401",
+        "author_name": "İpek Özkaya",
+        "institution": "Software Engineering Institute",
+        "venue": "IEEE Software",
+        "year": 2023
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P012",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "minimalist_creative",
+    "full_name": "Mohammed Latif Siddiq",
+    "email": "mohammed.latif.siddiq.12@example-qa.dev",
+    "location": "Menlo Park, CA USA",
+    "education_level": "bachelor",
+    "education": "University of Notre Dame — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | University of Notre Dame",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Large Language Models for Software Engineering: A Reproducibility Crisis at arXiv.",
+          "Engineered reproducible experimental pipelines using HTML, Python, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "HTML",
+      "Python",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "lsiddiqsunny",
+    "projects": [
+      {
+        "name": "lsiddiqsunny.github.io",
+        "url": "https://github.com/lsiddiqsunny/lsiddiqsunny.github.io",
+        "description": "Implemented lsiddiqsunny.github.io using HTML with modular architecture.",
+        "language": "HTML",
+        "stars": 1,
+        "topics": []
+      },
+      {
+        "name": "Undergraduate-Thesis",
+        "url": "https://github.com/lsiddiqsunny/Undergraduate-Thesis",
+        "description": "Thesis repository.",
+        "language": "Python",
+        "stars": 3,
+        "topics": [
+          "code-refactoring",
+          "sql-injection"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "Large Language Models for Software Engineering: A Reproducibility Crisis",
+        "doi": "10.48550/arxiv.2512.00651",
+        "url": "https://doi.org/10.48550/arxiv.2512.00651",
+        "author_name": "Mohammed Latif Siddiq",
+        "institution": "University of Notre Dame",
+        "venue": "arXiv",
+        "year": 2025
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "http://lsiddiqsunny.github.io",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P013",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "compact_ats",
+    "full_name": "Muneera Bano",
+    "email": "muneera.bano.13@example-qa.dev",
+    "location": "Houston",
+    "education_level": "master",
+    "education": "Data61 — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Data61",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Large language models for qualitative research in software engineering: exp at Automated Software Engineering.",
+          "Engineered reproducible experimental pipelines using HTML, Python, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "HTML",
+      "Python",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "vamseeachanta",
+    "projects": [
+      {
+        "name": "aceengineer-website",
+        "url": "https://github.com/vamseeachanta/aceengineer-website",
+        "description": "Implemented aceengineer-website using HTML with modular architecture.",
+        "language": "HTML",
+        "stars": 0,
+        "topics": []
+      },
+      {
+        "name": "assetutilities",
+        "url": "https://github.com/vamseeachanta/assetutilities",
+        "description": "Utilities for performing day to day tasks. Helps in automation of day to day business tasks",
+        "language": "Python",
+        "stars": 2,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "Large language models for qualitative research in software engineering: exploring opportunities and challenges",
+        "doi": "10.1007/s10515-023-00407-8",
+        "url": "https://doi.org/10.1007/s10515-023-00407-8",
+        "author_name": "Muneera Bano",
+        "institution": "Data61",
+        "venue": "Automated Software Engineering",
+        "year": 2023
+      }
+    ],
+    "certifications": [],
+    "leetcode": {
+      "username": "rock",
+      "solved": 1545,
+      "url": "https://leetcode.com/u/rock/"
+    },
+    "deployed_url": "https://aceengineer-website-delta.vercel.app",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P014",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "modern_two_col",
+    "full_name": "John E. Robert",
+    "email": "john.e.robert.14@example-qa.dev",
+    "location": "London, UK",
+    "education_level": "bachelor",
+    "education": "State University of Technology — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | State University of Technology",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Transforming Software Engineering and Software Acquisition with Large Langu at CRC Press eBooks.",
+          "Engineered reproducible experimental pipelines using Python, Git, SQL."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "ACabrejas",
+    "projects": [
+      {
+        "name": "JunctionRL",
+        "url": "https://github.com/ACabrejas/JunctionRL",
+        "description": "Design traffic signal control experiments in SUMO, train and inspect controllers in a local workbench, and export Google Cloud Batch or Slurm jobs.",
+        "language": "Python",
+        "stars": 46,
+        "topics": [
+          "gymnasium",
+          "offline-reinforcement-learning",
+          "python",
+          "reinforcement-learning",
+          "sumo"
+        ]
+      },
+      {
+        "name": "IEEE_SMC2020_RL_UrbanTraffic_Multimodal",
+        "url": "https://github.com/ACabrejas/IEEE_SMC2020_RL_UrbanTraffic_Multimodal",
+        "description": "Pre-print version of \"Assessment of Reward Functions in Reinforcement Learning for Multi-Modal Urban Traffic Control under Real-World limitations\"",
+        "language": "TeX",
+        "stars": 3,
+        "topics": [
+          "pedestrians",
+          "reinforcement-learning",
+          "reward-functions"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "Transforming Software Engineering and Software Acquisition with Large Language Models",
+        "doi": "10.1201/9781003492252-7",
+        "url": "https://doi.org/10.1201/9781003492252-7",
+        "author_name": "John E. Robert",
+        "institution": "State University of Technology",
+        "venue": "CRC Press eBooks",
+        "year": 2026
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://acabrejas.github.io/JunctionRL/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P015",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "minimalist_creative",
+    "full_name": "Muhammet Kürşat Görmez",
+    "email": "muhammet.k.r.at.g.rmez.15@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "phd",
+    "education": "Aselsan (Turkey) — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Aselsan (Turkey)",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Large Language Models for Software Engineering: A Systematic Mapping Study at Communications in Computer and Information Science.",
+          "Engineered reproducible experimental pipelines using Git, Python, SQL."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "arpitpatel25",
+    "projects": [
+      {
+        "name": "openingsfirst-mcp",
+        "url": "https://github.com/arpitpatel25/openingsfirst-mcp",
+        "description": "Job search MCP server: jobs from 150,000+ company career pages (US + India) for Claude, ChatGPT, Codex, Cursor",
+        "language": "",
+        "stars": 0,
+        "topics": [
+          "ai-agent",
+          "careers",
+          "chatgpt",
+          "claude",
+          "h1b"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "Large Language Models for Software Engineering: A Systematic Mapping Study",
+        "doi": "10.1007/978-3-031-71139-8_5",
+        "url": "https://doi.org/10.1007/978-3-031-71139-8_5",
+        "author_name": "Muhammet Kürşat Görmez",
+        "institution": "Aselsan (Turkey)",
+        "venue": "Communications in Computer and Information Science",
+        "year": 2024
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://openingsfirst.com/connect",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P016",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "compact_ats",
+    "full_name": "Sarah R Nadaf",
+    "email": "sarah.r.nadaf.16@example-qa.dev",
+    "location": "Budapest",
+    "education_level": "master",
+    "education": "R.V. College of Engineering — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | R.V. College of Engineering",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Kubernetes in Microservices at International Journal of Advanced Science and Computer Applications.",
+          "Engineered reproducible experimental pipelines using Python, HTML, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "HTML",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "utkualsir",
+    "projects": [
+      {
+        "name": "sharkyclips",
+        "url": "https://github.com/utkualsir/sharkyclips",
+        "description": "Drop a video, get ready-to-post Shorts. Free, local stream clipper for Kick, Twitch and YouTube: finds the best moments, bleeps swears, writes titles, shares to",
+        "language": "Python",
+        "stars": 48,
+        "topics": [
+          "ai",
+          "clipper",
+          "content-creation",
+          "desktop-app",
+          "ffmpeg"
+        ]
+      },
+      {
+        "name": "utkualsir.github.io",
+        "url": "https://github.com/utkualsir/utkualsir.github.io",
+        "description": "GitHub Pages user site (redirects to SharkyClips)",
+        "language": "HTML",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "Kubernetes in Microservices",
+        "doi": "10.47679/ijasca.v2i1.19",
+        "url": "https://doi.org/10.47679/ijasca.v2i1.19",
+        "author_name": "Sarah R Nadaf",
+        "institution": "R.V. College of Engineering",
+        "venue": "International Journal of Advanced Science and Computer Applications",
+        "year": 2022
+      }
+    ],
+    "certifications": [],
+    "leetcode": {
+      "username": "DBabichev",
+      "solved": 2448,
+      "url": "https://leetcode.com/u/DBabichev/"
+    },
+    "deployed_url": "https://utkualsir.github.io/sharkyclips-site/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P017",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "modern_two_col",
+    "full_name": "Vimal Raja Gopinathan",
+    "email": "vimal.raja.gopinathan.17@example-qa.dev",
+    "location": "Vilvoorde, Belgium",
+    "education_level": "phd",
+    "education": "Oracle (United States) — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Oracle (United States)",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Designing Cloud-Native Enterprise Systems by Modernizing Applications with  at International Journal of Research and Applied Innovations.",
+          "Engineered reproducible experimental pipelines using Python, JavaScript, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "SnaetWarre",
+    "projects": [
+      {
+        "name": "pulse",
+        "url": "https://github.com/SnaetWarre/pulse",
+        "description": "Pulse: if it stops, you're dead. A Redis-compatible in-memory store written in Blood.",
+        "language": "Python",
+        "stars": 12,
+        "topics": []
+      },
+      {
+        "name": "hans",
+        "url": "https://github.com/SnaetWarre/hans",
+        "description": "Implemented hans using JavaScript with modular architecture.",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "Designing Cloud-Native Enterprise Systems by Modernizing Applications with Microservices and Kubernetes Platforms",
+        "doi": "10.15662/ijrai.2025.0805015",
+        "url": "https://doi.org/10.15662/ijrai.2025.0805015",
+        "author_name": "Vimal Raja Gopinathan",
+        "institution": "Oracle (United States)",
+        "venue": "International Journal of Research and Applied Innovations",
+        "year": 2025
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://snaetwarre.github.io/portfolio/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P018",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "classic_latex",
+    "full_name": "Wei-Kai Lin",
+    "email": "wei.kai.lin.18@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "master",
+    "education": "National Taiwan Ocean University — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | National Taiwan Ocean University",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on MicroViSim: Simulation and Visualization of Kubernetes-Based Microservice S at IEEE/ACM International Conference on Automated Software Engineering Workshops (ASEW).",
+          "Engineered reproducible experimental pipelines using Python, HTML, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "HTML",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "LoveRain1997",
+    "projects": [
+      {
+        "name": "H3-AutoVideo-Skillpack",
+        "url": "https://github.com/LoveRain1997/H3-AutoVideo-Skillpack",
+        "description": "Implemented H3-AutoVideo-Skillpack using Python with modular architecture.",
+        "language": "Python",
+        "stars": 130,
+        "topics": []
+      },
+      {
+        "name": "h3-prompt-journal",
+        "url": "https://github.com/LoveRain1997/h3-prompt-journal",
+        "description": "Case-study journal of MiniMax H3 prompt engineering experiments",
+        "language": "HTML",
+        "stars": 618,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "MicroViSim: Simulation and Visualization of Kubernetes-Based Microservice Systems",
+        "doi": "10.1109/asew67777.2025.00038",
+        "url": "https://doi.org/10.1109/asew67777.2025.00038",
+        "author_name": "Wei-Kai Lin",
+        "institution": "National Taiwan Ocean University",
+        "venue": "IEEE/ACM International Conference on Automated Software Engineering Workshops (ASEW)",
+        "year": 2025
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P019",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "minimalist_creative",
+    "full_name": "Venkata Madhu Prateek Reddy Kambala",
+    "email": "venkata.madhu.prateek.re.19@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "master",
+    "education": "State University of Technology — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | State University of Technology",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Leveraging Kubernetes for Self-Healing Microservices: A Comparative Analysi at International Conference on Engineering Innovations and Technologies (ICoEIT).",
+          "Engineered reproducible experimental pipelines using Linux, Python, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Linux",
+      "Python",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "bolagnaise",
+    "projects": [
+      {
+        "name": "hdzero-goggle",
+        "url": "https://github.com/bolagnaise/hdzero-goggle",
+        "description": "HDZero Goggles 2 / Goggles / BoxPro custom firmware: releases (.bin downloads)",
+        "language": "Shell",
+        "stars": 1,
+        "topics": []
+      },
+      {
+        "name": "elrs-usb",
+        "url": "https://github.com/bolagnaise/elrs-usb",
+        "description": "See the stick positions your quad really receives over ExpressLRS, count false jumps, and fly sims with your quad as the receiver",
+        "language": "Python",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "Leveraging Kubernetes for Self-Healing Microservices: A Comparative Analysis and Future Directions",
+        "doi": "10.1109/icoeit63558.2025.11211721",
+        "url": "https://doi.org/10.1109/icoeit63558.2025.11211721",
+        "author_name": "Venkata Madhu Prateek Reddy Kambala",
+        "institution": "State University of Technology",
+        "venue": "International Conference on Engineering Innovations and Technologies (ICoEIT)",
+        "year": 2025
+      }
+    ],
+    "certifications": [],
+    "leetcode": {
+      "username": "hiepit",
+      "solved": 1467,
+      "url": "https://leetcode.com/u/hiepit/"
+    },
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P020",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "compact_ats",
+    "full_name": "Nidhi Vaniyawala",
+    "email": "nidhi.vaniyawala.20@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "phd",
+    "education": "Veer Narmad South Gujarat University — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Veer Narmad South Gujarat University",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Operation-aware communication strategy for distributed transactions in Kube at International Journal of Cloud Computing and Database Management.",
+          "Engineered reproducible experimental pipelines using Python, Linux, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "Linux",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "KSaifStack",
+    "projects": [
+      {
+        "name": "SearchTern-Listings",
+        "url": "https://github.com/KSaifStack/SearchTern-Listings",
+        "description": "A curated, auto-updated feed of internship and new grad roles for college students.",
+        "language": "Python",
+        "stars": 34,
+        "topics": [
+          "github",
+          "internship",
+          "internview",
+          "jobs",
+          "preparation"
+        ]
+      },
+      {
+        "name": "SearchTern",
+        "url": "https://github.com/KSaifStack/SearchTern",
+        "description": "Automated internship aggregator for college students. Scrapes 50,000+ listings hourly, with search, sorting, and a drag-and-drop application tracker.",
+        "language": "Python",
+        "stars": 13,
+        "topics": [
+          "career",
+          "college-students",
+          "internship",
+          "internship-tracker",
+          "job-board"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "Operation-aware communication strategy for distributed transactions in Kubernetes-based microservices",
+        "doi": "10.33545/27075907.2026.v7.i4a.93918",
+        "url": "https://doi.org/10.33545/27075907.2026.v7.i4a.93918",
+        "author_name": "Nidhi Vaniyawala",
+        "institution": "Veer Narmad South Gujarat University",
+        "venue": "International Journal of Cloud Computing and Database Management",
+        "year": 2026
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://searchtern.net/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P021",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "compact_ats",
+    "full_name": "Zhaolong Jian",
+    "email": "zhaolong.jian.21@example-qa.dev",
+    "location": "Odessa, Ukraine",
+    "education_level": "master",
+    "education": "Nankai University — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Nankai University",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on DRS: A deep reinforcement learning enhanced Kubernetes scheduler for micros at Software: Practice and Experience.",
+          "Engineered reproducible experimental pipelines using Python, Git, SQL."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Python",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "ml31415",
+    "projects": [
+      {
+        "name": "numpy-groupies",
+        "url": "https://github.com/ml31415/numpy-groupies",
+        "description": "Optimised tools for group-indexing operations: aggregated sum and more",
+        "language": "Python",
+        "stars": 210,
+        "topics": [
+          "groupby",
+          "numba",
+          "numpy",
+          "python"
+        ]
+      },
+      {
+        "name": "wpscrack",
+        "url": "https://github.com/ml31415/wpscrack",
+        "description": "Continuation of wpscrack originally written by Stefan Viehböck",
+        "language": "Python",
+        "stars": 42,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "DRS: A deep reinforcement learning enhanced Kubernetes scheduler for microservice‐based system",
+        "doi": "10.1002/spe.3284",
+        "url": "https://doi.org/10.1002/spe.3284",
+        "author_name": "Zhaolong Jian",
+        "institution": "Nankai University",
+        "venue": "Software: Practice and Experience",
+        "year": 2023
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P022",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "minimalist_creative",
+    "full_name": "Gustavo Mota Freire",
+    "email": "gustavo.mota.freire.22@example-qa.dev",
+    "location": "Chicago, Illinois",
+    "education_level": "bachelor",
+    "education": "Universidade de São Paulo — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Universidade de São Paulo",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on A distributed architecture of reactive microservices orchestrated by kubern at Digital Library of Theses and Dissertations  (Universidade de São Paulo).",
+          "Engineered reproducible experimental pipelines using Java, Spring Boot, LLMs."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "LLMs",
+      "Apache Kafka",
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "eschizoid",
+    "projects": [
+      {
+        "name": "telescope",
+        "url": "https://github.com/eschizoid/telescope",
+        "description": "Services that just map. The typed mapping layer for Java REST services: JSON, service and JPA entity in one model. Compile-checked rows, generated plain Java, a",
+        "language": "Java",
+        "stars": 21,
+        "topics": [
+          "annotation-processor",
+          "codegen",
+          "dto",
+          "hibernate",
+          "java"
+        ]
+      },
+      {
+        "name": "stride",
+        "url": "https://github.com/eschizoid/stride",
+        "description": "A local training intelligence engine for athletes and AI coaches",
+        "language": "Roc",
+        "stars": 6,
+        "topics": [
+          "cli",
+          "llm",
+          "roc-lang",
+          "sqlite",
+          "strava"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "A distributed architecture of reactive microservices orchestrated by kubernetes case study on load balancing in local cloud",
+        "doi": "10.11606/d.55.2025.tde-09092025-191832",
+        "url": "https://doi.org/10.11606/d.55.2025.tde-09092025-191832",
+        "author_name": "Gustavo Mota Freire",
+        "institution": "Universidade de São Paulo",
+        "venue": "Digital Library of Theses and Dissertations  (Universidade de São Paulo)",
+        "year": 2025
+      }
+    ],
+    "certifications": [],
+    "leetcode": {
+      "username": "wddd",
+      "solved": 1611,
+      "url": "https://leetcode.com/u/wddd/"
+    },
+    "deployed_url": "https://central.sonatype.com/artifact/io.github.eschizoid/telescope-core",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P023",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "classic_latex",
+    "full_name": "José Flora",
+    "email": "jos.flora.23@example-qa.dev",
+    "location": "Berlin, Germany",
+    "education_level": "phd",
+    "education": "University of Coimbra — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | University of Coimbra",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on A Study on the Aging and Fault Tolerance of Microservices in Kubernetes at IEEE Access.",
+          "Engineered reproducible experimental pipelines using Java, Docker, Apache Kafka."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "Docker",
+      "Apache Kafka",
+      "Spring Boot",
+      "Linux",
+      "PostgreSQL",
+      "React",
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "ivangfr",
+    "projects": [
+      {
+        "name": "spring-cloud-stream-event-sourcing-testcontainers",
+        "url": "https://github.com/ivangfr/spring-cloud-stream-event-sourcing-testcontainers",
+        "description": "Goal: create a Spring Boot application that handles users using Event Sourcing. So, whenever a user is created, updated, or deleted, an event informing this cha",
+        "language": "Java",
+        "stars": 27,
+        "topics": [
+          "avro",
+          "cassandra",
+          "docker",
+          "java",
+          "json"
+        ]
+      },
+      {
+        "name": "springboot-kong-plugins",
+        "url": "https://github.com/ivangfr/springboot-kong-plugins",
+        "description": "The goal of this project is to create a simple Spring Boot REST API and secure it with Kong using the LDAP Authentication and Basic Authentication plugins. Besi",
+        "language": "Shell",
+        "stars": 16,
+        "topics": [
+          "basic-authentication",
+          "docker",
+          "java",
+          "kong",
+          "kong-plugin"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "A Study on the Aging and Fault Tolerance of Microservices in Kubernetes",
+        "doi": "10.1109/access.2022.3231191",
+        "url": "https://doi.org/10.1109/access.2022.3231191",
+        "author_name": "José Flora",
+        "institution": "University of Coimbra",
+        "venue": "IEEE Access",
+        "year": 2022
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://ivangfr.github.io",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P024",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "classic_latex",
+    "full_name": "Kostandinos Myrtollari",
+    "email": "kostandinos.myrtollari.24@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "National and Kapodistrian University of Athens — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | National and Kapodistrian University of Athens",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on An unsupervised concept drift-aware anomaly detection system for microservi at SSRN Electronic Journal.",
+          "Engineered reproducible experimental pipelines using JavaScript, Next.js, Spring Boot."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "JavaScript",
+      "Next.js",
+      "Spring Boot",
+      "HTML",
+      "TypeScript",
+      "Apache Kafka",
+      "PostgreSQL",
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "mhnuk2007",
+    "projects": [
+      {
+        "name": "mhnuk2007.github.io",
+        "url": "https://github.com/mhnuk2007/mhnuk2007.github.io",
+        "description": "Portfolio of Mohan Lal, Java Backend Engineer — Spring Boot, Jakarta EE, distributed systems, and Eclipse/Jakarta EE open source.",
+        "language": "JavaScript",
+        "stars": 1,
+        "topics": [
+          "jakarta-ee",
+          "java-backend",
+          "nextjs",
+          "portfolio",
+          "spring-boot"
+        ]
+      },
+      {
+        "name": "mhnuk2007",
+        "url": "https://github.com/mhnuk2007/mhnuk2007",
+        "description": "Mohan Lal — Java Backend Engineer (Spring Boot, Jakarta EE, distributed systems). Eclipse GlassFish and Jakarta EE open-source contributor; creator of FinSim.",
+        "language": "HTML",
+        "stars": 1,
+        "topics": [
+          "config",
+          "github-config"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "An unsupervised concept drift-aware anomaly detection system for microservices applications on Kubernetes",
+        "doi": "10.2139/ssrn.6367394",
+        "url": "https://doi.org/10.2139/ssrn.6367394",
+        "author_name": "Kostandinos Myrtollari",
+        "institution": "National and Kapodistrian University of Athens",
+        "venue": "SSRN Electronic Journal",
+        "year": 2026
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://mhnuk2007.tech/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P025",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "compact_ats",
+    "full_name": "Jonghwan Park",
+    "email": "jonghwan.park.25@example-qa.dev",
+    "location": "Indonesia",
+    "education_level": "bachelor",
+    "education": "Korea Electronics Technology Institute — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Korea Electronics Technology Institute",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Resource Metric Refining Module for AIOps Learning Data in Kubernetes Micro at KSII Transactions on Internet and Information Systems.",
+          "Engineered reproducible experimental pipelines using HTML, Java, Apache Kafka."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "HTML",
+      "Java",
+      "Apache Kafka",
+      "Spring Boot",
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "mudiadamz",
+    "projects": [
+      {
+        "name": "mudiadamz.github.io",
+        "url": "https://github.com/mudiadamz/mudiadamz.github.io",
+        "description": "Halaman depan Adam Mudianto, developer lead dari Indonesia.",
+        "language": "HTML",
+        "stars": 0,
+        "topics": []
+      },
+      {
+        "name": "spring-kafka-request-reply",
+        "url": "https://github.com/mudiadamz/spring-kafka-request-reply",
+        "description": "Request and reply over Kafka with Spring's ReplyingKafkaTemplate: send a message, wait for the answer",
+        "language": "Java",
+        "stars": 6,
+        "topics": [
+          "java",
+          "kafka",
+          "request-reply",
+          "spring-boot",
+          "spring-kafka"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "Resource Metric Refining Module for AIOps Learning Data in Kubernetes Microservice",
+        "doi": "10.3837/tiis.2023.06.003",
+        "url": "https://doi.org/10.3837/tiis.2023.06.003",
+        "author_name": "Jonghwan Park",
+        "institution": "Korea Electronics Technology Institute",
+        "venue": "KSII Transactions on Internet and Information Systems",
+        "year": 2023
+      }
+    ],
+    "certifications": [],
+    "leetcode": {
+      "username": "SecondThread",
+      "solved": 14,
+      "url": "https://leetcode.com/u/SecondThread/"
+    },
+    "deployed_url": "https://mudiadamz.github.io/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P026",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "compact_ats",
+    "full_name": "Muhammad Usman",
+    "email": "muhammad.usman.26@example-qa.dev",
+    "location": "London",
+    "education_level": "bachelor",
+    "education": "Karlstad University — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Karlstad University",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on A Survey on Observability of Distributed Edge & Container-Based Microservic at IEEE Access.",
+          "Engineered reproducible experimental pipelines using Java, Spring Boot, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "MakeSomeFakeNews",
+    "projects": [
+      {
+        "name": "lemon-erp",
+        "url": "https://github.com/MakeSomeFakeNews/lemon-erp",
+        "description": "柠檬ERP（Lemon ERP）真正 100% 开源、无功能限制的 ERP 系统：进销存、生产制造 MES、仓储 WMS、财务、CRM、人力 HR、项目管理、BI 与 AI，Spring Boot + Vue 3，支持 SaaS 多租户、审批流、微信小程序。 在线演示 https://erp.dqq.me · Trul",
+        "language": "Java",
+        "stars": 127,
+        "topics": [
+          "accounting",
+          "ant-design-vue",
+          "crm",
+          "erp",
+          "erp-software"
+        ]
+      },
+      {
+        "name": "lemon-ecom",
+        "url": "https://github.com/MakeSomeFakeNews/lemon-ecom",
+        "description": "柠檬跨境ERP：一套系统管好全球店铺。开源免费、可私有化部署的跨境电商 ERP，支持亚马逊、速卖通、虾皮、Lazada、TikTok Shop、Temu、eBay、Shopify、沃尔玛等 11 个平台，覆盖刊登定价、订单发货、FBA 与海外仓、头程、广告、结算利润、采购仓库财务一体，内置 AI 运营助手与自动化规则，",
+        "language": "Java",
+        "stars": 58,
+        "topics": [
+          "ai",
+          "aliexpress",
+          "amazon",
+          "amazon-fba",
+          "cross-border-ecommerce"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "A Survey on Observability of Distributed Edge & Container-Based Microservices",
+        "doi": "10.1109/access.2022.3193102",
+        "url": "https://doi.org/10.1109/access.2022.3193102",
+        "author_name": "Muhammad Usman",
+        "institution": "Karlstad University",
+        "venue": "IEEE Access",
+        "year": 2022
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://makesomefakenews.github.io/lemon-erp-website/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P027",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "modern_two_col",
+    "full_name": "Venkatramana Reddy Panyala",
+    "email": "venkatramana.reddy.panya.27@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "Yahoo (United States) — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Yahoo (United States)",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on PIONEERING KUBERNETES-BASED MICROSERVICES ARCHITECTURES FOR HIGH-THROUGHPUT at IEEE / ACM Conference.",
+          "Engineered reproducible experimental pipelines using TypeScript, Java, LLMs."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "TypeScript",
+      "Java",
+      "LLMs",
+      "React",
+      "Spring Boot",
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "CoooderSan",
+    "projects": [
+      {
+        "name": "invoker",
+        "url": "https://github.com/CoooderSan/invoker",
+        "description": "AI skill control plane that diagnoses and fixes host-side dependencies, config, and auth so installed skills can actually run.",
+        "language": "TypeScript",
+        "stars": 2,
+        "topics": []
+      },
+      {
+        "name": "weaver",
+        "url": "https://github.com/CoooderSan/weaver",
+        "description": "Agent control plane: immutable agent versions, deployments, runs and audit, executing through a pinned Pi Runtime. Apache-2.0.",
+        "language": "Java",
+        "stars": 7,
+        "topics": [
+          "agent-platform",
+          "ai-agents",
+          "control-plane",
+          "llm",
+          "mcp"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "PIONEERING KUBERNETES-BASED MICROSERVICES ARCHITECTURES FOR HIGH-THROUGHPUT DIGITAL SERVICES",
+        "doi": "10.34218/ijdard_01_02_001",
+        "url": "https://doi.org/10.34218/ijdard_01_02_001",
+        "author_name": "Venkatramana Reddy Panyala",
+        "institution": "Yahoo (United States)",
+        "venue": "IEEE / ACM Conference",
+        "year": 2022
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P028",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "classic_latex",
+    "full_name": "Srichandra Boosa",
+    "email": "srichandra.boosa.28@example-qa.dev",
+    "location": "Switzerland",
+    "education_level": "master",
+    "education": "State University of Technology — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | State University of Technology",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on From Monolithic Systems to Cloud-Native Ecosystems: Modernizing Enterprise  at American International Journal of Computer Science and Technology.",
+          "Engineered reproducible experimental pipelines using TypeScript, React, Spring Boot."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "TypeScript",
+      "React",
+      "Spring Boot",
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "github_username": "patbaumgartner",
+    "projects": [
+      {
+        "name": "w-corne-visualizer",
+        "url": "https://github.com/patbaumgartner/w-corne-visualizer",
+        "description": "A browser-based visualizer for the W-Corne split keyboard layout.",
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": [
+          "html",
+          "react",
+          "visualizer",
+          "w-corne"
+        ]
+      },
+      {
+        "name": "talk-spring-boot-3.0-is-coming",
+        "url": "https://github.com/patbaumgartner/talk-spring-boot-3.0-is-coming",
+        "description": "Talk materials for What Is New in Spring Boot 3.",
+        "language": "",
+        "stars": 3,
+        "topics": [
+          "conference-talk",
+          "java",
+          "spring-boot"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "From Monolithic Systems to Cloud-Native Ecosystems: Modernizing Enterprise Applications with Kubernetes and Microservices",
+        "doi": "10.63282/3117-5481/aijcst-v7i2p110",
+        "url": "https://doi.org/10.63282/3117-5481/aijcst-v7i2p110",
+        "author_name": "Srichandra Boosa",
+        "institution": "State University of Technology",
+        "venue": "American International Journal of Computer Science and Technology",
+        "year": 2025
+      }
+    ],
+    "certifications": [],
+    "leetcode": {
+      "username": "votrubac",
+      "solved": 3824,
+      "url": "https://leetcode.com/u/votrubac/"
+    },
+    "deployed_url": "https://patbaumgartner.github.io/w-corne-visualizer/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P029",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "modern_two_col",
+    "full_name": "Zhengyi Wang",
+    "email": "zhengyi.wang.29@example-qa.dev",
+    "location": "Turkey",
+    "education_level": "phd",
+    "education": "State University of Technology — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | State University of Technology",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Transformer Fault Detection Algorithm Based on Computer Vision and Deep Lea at International Conference on 3D Immersion, Interaction and Multi-sensory Experiences (ICDIIME).",
+          "Engineered reproducible experimental pipelines using Java, React, Spring Boot."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "React",
+      "Spring Boot",
+      "Python",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "aspinozaxxx-lab",
+    "projects": [
+      {
+        "name": "growerhub",
+        "url": "https://github.com/aspinozaxxx-lab/growerhub",
+        "description": "Greenhouse monitoring and automation with Zigbee2MQTT, MQTT and ESP32. Try a live demo farm with sensor history, lighting and watering - no hardware or sign-up.",
+        "language": "Java",
+        "stars": 7,
+        "topics": [
+          "esp32",
+          "greenhouse-automation",
+          "iot",
+          "irrigation",
+          "mqtt"
+        ]
+      },
+      {
+        "name": "MLSystem2",
+        "url": "https://github.com/aspinozaxxx-lab/MLSystem2",
+        "description": "упрощение и развитие mlsystem",
+        "language": "Python",
+        "stars": 1,
+        "topics": []
+      }
+    ],
+    "publications": [
+      {
+        "title": "Transformer Fault Detection Algorithm Based on Computer Vision and Deep Learning Technology",
+        "doi": "10.1109/icdiime59043.2023.00081",
+        "url": "https://doi.org/10.1109/icdiime59043.2023.00081",
+        "author_name": "Zhengyi Wang",
+        "institution": "State University of Technology",
+        "venue": "International Conference on 3D Immersion, Interaction and Multi-sensory Experiences (ICDIIME)",
+        "year": 2023
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://growerhub.ru/app/demo/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=demo_launch&utm_content=repository_about",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P030",
+    "group": "A_RESEARCHER_GITHUB",
+    "template": "classic_latex",
+    "full_name": "Abha Singh Sardar",
+    "email": "abha.singh.sardar.30@example-qa.dev",
+    "location": "Bühl",
+    "education_level": "master",
+    "education": "Maulana Azad National Institute of Technology — M.S. Computer Science (2021 - 2023)",
+    "experience": [
+      {
+        "title": "Graduate Research Assistant | Maulana Azad National Institute of Technology",
+        "start": "Sep 2022",
+        "end": "Present",
+        "is_intern": true,
+        "bullets": [
+          "Published peer-reviewed research on Enhancing Computer Vision Performance: A Hybrid Deep Learning Approach with at Communications in Computer and Information Science.",
+          "Engineered reproducible experimental pipelines using Rust, Docker, TypeScript."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Rust",
+      "Docker",
+      "TypeScript",
+      "Python",
+      "Git",
+      "SQL"
+    ],
+    "github_username": "firsttris",
+    "projects": [
+      {
+        "name": "haul",
+        "url": "https://github.com/firsttris/haul",
+        "description": "Self-hosted download manager for file hosters, a headless JDownloader and pyLoad alternative. Premium accounts, Click'n'Load browser extension, captcha solving,",
+        "language": "Rust",
+        "stars": 33,
+        "topics": [
+          "1fichier",
+          "captcha-solver",
+          "click-n-load",
+          "docker",
+          "download-manager"
+        ]
+      },
+      {
+        "name": "namarr",
+        "url": "https://github.com/firsttris/namarr",
+        "description": "Self-hosted media renamer for movies, series and anime. FileBot-style matching against TMDB, TheTVDB, TVmaze and AniDB, ReNamer-style rules for photos and music",
+        "language": "TypeScript",
+        "stars": 12,
+        "topics": [
+          "anidb",
+          "anime",
+          "bun",
+          "docker",
+          "emby"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "Enhancing Computer Vision Performance: A Hybrid Deep Learning Approach with CNNs and Vision Transformers",
+        "doi": "10.1007/978-3-031-58174-8_49",
+        "url": "https://doi.org/10.1007/978-3-031-58174-8_49",
+        "author_name": "Abha Singh Sardar",
+        "institution": "Maulana Azad National Institute of Technology",
+        "venue": "Communications in Computer and Information Science",
+        "year": 2024
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://firsttris.github.io/haul/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P031",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "classic_latex",
+    "full_name": "speedone Kumar",
+    "email": "speedone.kumar.31@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in TypeScript, Docker, React serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "TypeScript",
+      "Docker",
+      "React",
+      "JavaScript",
+      "Git",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "speedone",
+    "projects": [
+      {
+        "name": "mietfuchs",
+        "url": "https://github.com/speedone/mietfuchs",
+        "description": "Kostenloses Programm für die Nebenkostenabrechnung privater Vermieter – komplett lokal, ohne Cloud und ohne Konto. Mit Heizkostenabrechnung, Mietkonto, Anlage-V",
+        "language": "TypeScript",
+        "stars": 22,
+        "topics": [
+          "anlage-v",
+          "betriebskosten",
+          "betriebskostenabrechnung",
+          "docker",
+          "express"
+        ]
+      },
+      {
+        "name": "mietfuchs-website",
+        "url": "https://github.com/speedone/mietfuchs-website",
+        "description": "Website von Mietfuchs: kostenlose Nebenkostenabrechnung für private Vermieter",
+        "language": "TypeScript",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "neal_wu",
+      "solved": 253,
+      "url": "https://leetcode.com/u/neal_wu/"
+    },
+    "claimed_leetcode_solved": 243,
+    "deployed_url": "https://mietfuchs-app.de",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P032",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "minimalist_creative",
+    "full_name": "canbmaj7 Kumar",
+    "email": "canbmaj7.kumar.32@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in JavaScript, Python, C serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "JavaScript",
+      "Python",
+      "C",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "canbmaj7",
+    "projects": [
+      {
+        "name": "modaplus-kombin",
+        "url": "https://github.com/canbmaj7/modaplus-kombin",
+        "description": "Insider One AI Weekend | Modi: ModaPlus için bütçeye, bedene ve stoğa göre kombin öneren stil asistanı",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": []
+      },
+      {
+        "name": "whorl",
+        "url": "https://github.com/canbmaj7/whorl",
+        "description": "Fingerprint setup for Linux, from sensor to sudo: detect, install community drivers, enroll, wire into PAM.",
+        "language": "Python",
+        "stars": 0,
+        "topics": [
+          "fingerprint",
+          "fprintd",
+          "libfprint",
+          "linux",
+          "pam"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "lee215",
+      "solved": 723,
+      "url": "https://leetcode.com/u/lee215/"
+    },
+    "claimed_leetcode_solved": 713,
+    "deployed_url": "https://github.com/canbmaj7/whorl",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P033",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "compact_ats",
+    "full_name": "R. Kumar",
+    "email": "r.kumar.33@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Python, Git, Docker serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "roperi",
+    "projects": [
+      {
+        "name": "Podcast2Wordpress",
+        "url": "https://github.com/roperi/Podcast2Wordpress",
+        "description": "Podcast2Wordpress automates podcast-to-blog post conversion on WordPress. It employs audio transcription, content processing, image generation, and WordPress up",
+        "language": "Python",
+        "stars": 0,
+        "topics": [
+          "audio-processing",
+          "chatgpt",
+          "podcast",
+          "python",
+          "wordpress"
+        ]
+      },
+      {
+        "name": "context-eval",
+        "url": "https://github.com/roperi/context-eval",
+        "description": "Choose your coding agent on evidence, not vibes: run each setup on the same real bugs, let a hidden test decide, and see what it cost.",
+        "language": "Python",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "votrubac",
+      "solved": 3824,
+      "url": "https://leetcode.com/u/votrubac/"
+    },
+    "claimed_leetcode_solved": 3814,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P034",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "minimalist_creative",
+    "full_name": "NABORAJ SARKAR",
+    "email": "naboraj.sarkar.34@example-qa.dev",
+    "location": "IN YOUR HEART💕",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | NSGO",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in TypeScript, React, Python serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "TypeScript",
+      "React",
+      "Python",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "naborajs",
+    "projects": [
+      {
+        "name": "birthday-bloom",
+        "url": "https://github.com/naborajs/birthday-bloom",
+        "description": "Interactive happy birthday website & 3D digital card template with cake cutting, fireworks, wishes & URL sharing. Open-source React, Three.js & TypeScript.",
+        "language": "TypeScript",
+        "stars": 56,
+        "topics": [
+          "3d",
+          "birthday",
+          "birthday-card",
+          "birthday-gift",
+          "birthday-website"
+        ]
+      },
+      {
+        "name": "CloudDrive",
+        "url": "https://github.com/naborajs/CloudDrive",
+        "description": "Cloud Drive for Windows & Linux: mount Google Drive, TeraBox, Proton Drive, MEGA, S3 & SFTP as local drives via WinFsp/FUSE & rclone. Low RAM, smart cache.",
+        "language": "PowerShell",
+        "stars": 8,
+        "topics": [
+          "cloud-drive",
+          "cloud-storage",
+          "cloud-storage-manager",
+          "cloud-sync",
+          "clouddrive"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "StefanPochmann",
+      "solved": 932,
+      "url": "https://leetcode.com/u/StefanPochmann/"
+    },
+    "claimed_leetcode_solved": 922,
+    "deployed_url": "https://birthday-bloom.naborajs.me/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P035",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "compact_ats",
+    "full_name": "huchukato Kumar",
+    "email": "huchukato.kumar.35@example-qa.dev",
+    "location": "Italy",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Linux, TypeScript, Flask serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Linux",
+      "TypeScript",
+      "Flask",
+      "Machine Learning",
+      "React",
+      "Python",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "huchukato",
+    "projects": [
+      {
+        "name": "modal-comfyui-mmh3",
+        "url": "https://github.com/huchukato/modal-comfyui-mmh3",
+        "description": "ComfyUI MiniMax H3 on Modal — the huchukato/comfyui-qwenvl-runpod image deployed as interactive ComfyUI on serverless GPU (L40S). One-command start/stop, persis",
+        "language": "Shell",
+        "stars": 0,
+        "topics": [
+          "ai-video",
+          "comfyui",
+          "minimax",
+          "modal",
+          "serverless-gpu"
+        ]
+      },
+      {
+        "name": "stemify-audio-splitter",
+        "url": "https://github.com/huchukato/stemify-audio-splitter",
+        "description": "🎵 AI-powered audio separation tool - Split any audio file into vocals, drums, bass, and other instruments using advanced machine learning. Built with React, Fla",
+        "language": "TypeScript",
+        "stars": 26,
+        "topics": [
+          "ai",
+          "audio-editor",
+          "audio-processing",
+          "audio-separation",
+          "demucs"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "awice",
+      "solved": 3268,
+      "url": "https://leetcode.com/u/awice/"
+    },
+    "claimed_leetcode_solved": 3258,
+    "deployed_url": "https://huchukato.dev/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P036",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "modern_two_col",
+    "full_name": "Evgeniy Pyatkov",
+    "email": "evgeniy.pyatkov.36@example-qa.dev",
+    "location": "World",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | dodopizza",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in TypeScript, React, Go serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "TypeScript",
+      "React",
+      "Go",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "JackUait",
+    "projects": [
+      {
+        "name": "blok",
+        "url": "https://github.com/JackUait/blok",
+        "description": "The editor people know from Notion, inside your own app.",
+        "language": "TypeScript",
+        "stars": 73,
+        "topics": [
+          "angular",
+          "block-editor",
+          "contenteditable",
+          "crdt",
+          "dotnet"
+        ]
+      },
+      {
+        "name": "wisp-deck",
+        "url": "https://github.com/JackUait/wisp-deck",
+        "description": "The most advanced agent multiplexer + harness that combines the best practices from UI and TUI interfaces in a single tool 👻",
+        "language": "Go",
+        "stars": 9,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "uwi",
+      "solved": 2205,
+      "url": "https://leetcode.com/u/uwi/"
+    },
+    "claimed_leetcode_solved": 2195,
+    "deployed_url": "https://blokeditor.com",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P037",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "compact_ats",
+    "full_name": "Sungyu Kang",
+    "email": "sungyu.kang.37@example-qa.dev",
+    "location": "Seoul, Republic of Korea",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | toss",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in TypeScript, Android, React serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "TypeScript",
+      "Android",
+      "React",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "gronxb",
+    "projects": [
+      {
+        "name": "bake-native",
+        "url": "https://github.com/gronxb/bake-native",
+        "description": "Cross-platform native UI framework that renders the first frame before JS boots — React or Octane + CSS for iOS, Android, macOS, Windows, and Web.",
+        "language": "TypeScript",
+        "stars": 28,
+        "topics": [
+          "android",
+          "cross-platform",
+          "hermes",
+          "ios",
+          "macos"
+        ]
+      },
+      {
+        "name": "codex-relay",
+        "url": "https://github.com/gronxb/codex-relay",
+        "description": "Use Codex from your phone while the real work stays on your computer.",
+        "language": "TypeScript",
+        "stars": 794,
+        "topics": [
+          "codex",
+          "codex-mobile",
+          "codex-remote-controls"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "tourist",
+      "solved": 4,
+      "url": "https://leetcode.com/u/tourist/"
+    },
+    "claimed_leetcode_solved": 20,
+    "deployed_url": "https://bake-native.com",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P038",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "compact_ats",
+    "full_name": "tzzzzzz. Kumar",
+    "email": "tzzzzzz.kumar.38@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in TypeScript, React, JavaScript serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "TypeScript",
+      "React",
+      "JavaScript",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "WebCoderT",
+    "projects": [
+      {
+        "name": "olua",
+        "url": "https://github.com/WebCoderT/olua",
+        "description": "A full-stack MMO-style game — Cocos Creator 3.8.7 client, NestJS authoritative server (node:sqlite), React admin console, and a Docker Compose deployment.",
+        "language": "TypeScript",
+        "stars": 34,
+        "topics": [
+          "ai",
+          "cocos-creator",
+          "docker-compose",
+          "game",
+          "game-server"
+        ]
+      },
+      {
+        "name": "tz-logger",
+        "url": "https://github.com/WebCoderT/tz-logger",
+        "description": "a log package for js",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "errichto",
+      "solved": 228,
+      "url": "https://leetcode.com/u/errichto/"
+    },
+    "claimed_leetcode_solved": 218,
+    "deployed_url": "http://yimw.cn",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P039",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "modern_two_col",
+    "full_name": "Anthony Clerici",
+    "email": "anthony.clerici.39@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Go, Kubernetes, Linux serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Go",
+      "Kubernetes",
+      "Linux",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "aclerici38",
+    "projects": [
+      {
+        "name": "pocket-id-operator",
+        "url": "https://github.com/aclerici38/pocket-id-operator",
+        "description": "Kubernetes Operator to manage Pocket-ID",
+        "language": "Go",
+        "stars": 72,
+        "topics": [
+          "homelab",
+          "kubebuilder",
+          "kubernetes",
+          "kubernetes-operator",
+          "pocket-id"
+        ]
+      },
+      {
+        "name": "k8s-versioned-schemas",
+        "url": "https://github.com/aclerici38/k8s-versioned-schemas",
+        "description": "JSON schemas for kubernetes resources, versioned with the apps that distribute them",
+        "language": "Shell",
+        "stars": 4,
+        "topics": [
+          "kubernetes",
+          "renovate",
+          "yaml-schemas"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "tmwilliamlin168",
+      "solved": 208,
+      "url": "https://leetcode.com/u/tmwilliamlin168/"
+    },
+    "claimed_leetcode_solved": 198,
+    "deployed_url": "https://pocket-id-operator.pages.dev",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P040",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "compact_ats",
+    "full_name": "Hongbo Miao",
+    "email": "hongbo.miao.40@example-qa.dev",
+    "location": "New York",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Python, GraphQL, Kubernetes serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "GraphQL",
+      "Kubernetes",
+      "LLMs",
+      "Machine Learning",
+      "TypeScript",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "hongbo-miao",
+    "projects": [
+      {
+        "name": "algorithms",
+        "url": "https://github.com/hongbo-miao/algorithms",
+        "description": "Implemented algorithms using Python with modular architecture.",
+        "language": "Python",
+        "stars": 202,
+        "topics": [
+          "algorithm",
+          "back-tracking",
+          "bfs",
+          "binary-search",
+          "data-structure"
+        ]
+      },
+      {
+        "name": "lab",
+        "url": "https://github.com/hongbo-miao/lab",
+        "description": "research & development",
+        "language": "Python",
+        "stars": 303,
+        "topics": [
+          "aerospace",
+          "autonomy",
+          "cloud-native",
+          "computational-fluid-dynamics",
+          "computer-vision"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "benq",
+      "solved": 1,
+      "url": "https://leetcode.com/u/benq/"
+    },
+    "claimed_leetcode_solved": 20,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P041",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "classic_latex",
+    "full_name": "Mahdi Rasouli",
+    "email": "mahdi.rasouli.41@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | FeleshAI",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Python, FastAPI, LLMs serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "FastAPI",
+      "LLMs",
+      "Machine Learning",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "raspoli",
+    "projects": [
+      {
+        "name": "mlx-serve",
+        "url": "https://github.com/raspoli/mlx-serve",
+        "description": "Local inference server for Apple Silicon — hot-swaps MLX models (LLM, vision, embeddings, TTS, STT) via OpenAI API",
+        "language": "Python",
+        "stars": 24,
+        "topics": [
+          "apple-silicon",
+          "embeddings",
+          "fastapi",
+          "inference-server",
+          "llm"
+        ]
+      },
+      {
+        "name": "Prisoner-s-dilemma-Network-Effect",
+        "url": "https://github.com/raspoli/Prisoner-s-dilemma-Network-Effect",
+        "description": "We study Effect of different Network on Prisoner's dilemma  problem",
+        "language": "Python",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "cuiaoxiang",
+      "solved": 1366,
+      "url": "https://leetcode.com/u/cuiaoxiang/"
+    },
+    "claimed_leetcode_solved": 1356,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P042",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "modern_two_col",
+    "full_name": "Chengfeng Zhou",
+    "email": "chengfeng.zhou.42@example-qa.dev",
+    "location": "Xuhui, Shanghai",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in HTML, Python, LLMs serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "HTML",
+      "Python",
+      "LLMs",
+      "Machine Learning",
+      "JavaScript",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "joe1chief",
+    "projects": [
+      {
+        "name": "pi-sre-rsi",
+        "url": "https://github.com/joe1chief/pi-sre-rsi",
+        "description": "Python SRE agent harness evolution with pi, GEPA and paired evaluation.",
+        "language": "HTML",
+        "stars": 0,
+        "topics": []
+      },
+      {
+        "name": "awesome-llm-tech-reports",
+        "url": "https://github.com/joe1chief/awesome-llm-tech-reports",
+        "description": "Model releases and technical reports for large language and multimodal models, with a release timeline and a word cloud built from source documents.",
+        "language": "Python",
+        "stars": 36,
+        "topics": [
+          "ai",
+          "arxiv",
+          "awesome-list",
+          "claude",
+          "gemini"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "huahua",
+      "solved": 145,
+      "url": "https://leetcode.com/u/huahua/"
+    },
+    "claimed_leetcode_solved": 135,
+    "deployed_url": "https://joe1chief.github.io/awesome-llm-tech-reports/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P043",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "modern_two_col",
+    "full_name": "Holden Salomon",
+    "email": "holden.salomon.43@example-qa.dev",
+    "location": "Georgia",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Python, Docker, Machine Learning serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "Docker",
+      "Machine Learning",
+      "Git",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "sudolulo",
+    "projects": [
+      {
+        "name": "winnow",
+        "url": "https://github.com/sudolulo/winnow",
+        "description": "Automatically selects diverse photos from Immich as training data for Frigate face recognition",
+        "language": "Python",
+        "stars": 17,
+        "topics": [
+          "arcface",
+          "docker",
+          "face-recognition",
+          "frigate",
+          "home-automation"
+        ]
+      },
+      {
+        "name": "winnow-new",
+        "url": "https://github.com/sudolulo/winnow-new",
+        "description": "Automatically selects diverse photos from Immich as training data for Frigate face recognition",
+        "language": "Python",
+        "stars": 0,
+        "topics": [
+          "arcface",
+          "docker",
+          "face-recognition",
+          "frigate",
+          "home-automation"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "rock",
+      "solved": 1545,
+      "url": "https://leetcode.com/u/rock/"
+    },
+    "claimed_leetcode_solved": 1535,
+    "deployed_url": "https://github.com/sudolulo/winnow/wiki",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P044",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "modern_two_col",
+    "full_name": "Ítalo Gomes Gonçalves",
+    "email": "talo.gomes.gon.alves.44@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Python, Machine Learning, R serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "R",
+      "TypeScript",
+      "React",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "italo-goncalves",
+    "projects": [
+      {
+        "name": "geoML",
+        "url": "https://github.com/italo-goncalves/geoML",
+        "description": "Spatial modeling using machine learning concepts",
+        "language": "Python",
+        "stars": 119,
+        "topics": [
+          "machine-learning",
+          "spatial-data",
+          "spatial-statistics"
+        ]
+      },
+      {
+        "name": "geomod3D",
+        "url": "https://github.com/italo-goncalves/geomod3D",
+        "description": "Implicit 3D geological modeling and geostatistics",
+        "language": "R",
+        "stars": 33,
+        "topics": [
+          "geostatistics",
+          "implicit-modeling"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "ye15",
+      "solved": 3340,
+      "url": "https://leetcode.com/u/ye15/"
+    },
+    "claimed_leetcode_solved": 3330,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P045",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "minimalist_creative",
+    "full_name": "Amey Thakur",
+    "email": "amey.thakur.45@example-qa.dev",
+    "location": "Canada",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Git, Docker, SQL serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "Amey-Thakur",
+    "projects": [
+      {
+        "name": "DATABASE-MANAGEMENT-SYSTEM-AND-DATABASE-MANAGEMENT-SYSTEM-LAB",
+        "url": "https://github.com/Amey-Thakur/DATABASE-MANAGEMENT-SYSTEM-AND-DATABASE-MANAGEMENT-SYSTEM-LAB",
+        "description": "CSC502: Database Management System [DBMS] & CSL503: Database Management System Lab [DBMS Lab] | TE Semester V | Computer Engineering",
+        "language": "",
+        "stars": 18,
+        "topics": [
+          "amey",
+          "amey-thakur",
+          "ameyarc",
+          "ameythakur",
+          "car-rental-system"
+        ]
+      },
+      {
+        "name": "CLAUDE-CERTIFICATIONS",
+        "url": "https://github.com/Amey-Thakur/CLAUDE-CERTIFICATIONS",
+        "description": "Study guide for all five Anthropic Claude certifications: Associate Foundations (CCAO-F), Developer Foundations (CCDV-F), Developer Professional (CCDV-P), Archi",
+        "language": "",
+        "stars": 239,
+        "topics": [
+          "amey",
+          "amey-thakur",
+          "ameyarc",
+          "ameythakur",
+          "anthropic"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "lzl124631x",
+      "solved": 2459,
+      "url": "https://leetcode.com/u/lzl124631x/"
+    },
+    "claimed_leetcode_solved": 2449,
+    "deployed_url": "https://github.com/Amey-Thakur/COMPUTER-ENGINEERING",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P046",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "minimalist_creative",
+    "full_name": "Félix Chavelli",
+    "email": "f.lix.chavelli.46@example-qa.dev",
+    "location": "Paris",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | Inria, Ecole Normale Supérieure",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Python, Machine Learning, Git serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "fchavelli",
+    "projects": [
+      {
+        "name": "tsseg",
+        "url": "https://github.com/fchavelli/tsseg",
+        "description": "A Python library for Time Series Segmentation [ECML-PKDD'26]",
+        "language": "Python",
+        "stars": 25,
+        "topics": [
+          "change-point-detection",
+          "machine-learning",
+          "python",
+          "regime-detection",
+          "segmentation"
+        ]
+      },
+      {
+        "name": "TSB-SEG",
+        "url": "https://github.com/fchavelli/TSB-SEG",
+        "description": "A Systematic Benchmark for Time Series Segmentation [NeurIPS'26]",
+        "language": "Python",
+        "stars": 4,
+        "topics": [
+          "benchmark",
+          "change-point-detection",
+          "machine-learning",
+          "python",
+          "regime-detection"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "DBabichev",
+      "solved": 2448,
+      "url": "https://leetcode.com/u/DBabichev/"
+    },
+    "claimed_leetcode_solved": 2438,
+    "deployed_url": "https://fchavelli.github.io/tsseg",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P047",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "compact_ats",
+    "full_name": "Bharat Malhotra",
+    "email": "bharat.malhotra.47@example-qa.dev",
+    "location": "India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Python, LLMs, Machine Learning serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "LLMs",
+      "Machine Learning",
+      "JavaScript",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "ErBharatMalhotra",
+    "projects": [
+      {
+        "name": "open-source-ai-radar",
+        "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar",
+        "description": "Scores 11,700+ open-source AI repos on Impact / Velocity / Health - refreshed 6x daily.",
+        "language": "Python",
+        "stars": 23,
+        "topics": [
+          "ai",
+          "ai-agents",
+          "analytics",
+          "artificial-intelligence",
+          "astro"
+        ]
+      },
+      {
+        "name": "IndexSutra",
+        "url": "https://github.com/ErBharatMalhotra/IndexSutra",
+        "description": "An open community resource index with curated lists, APIs and discovery automation",
+        "language": "JavaScript",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "archit91",
+      "solved": 896,
+      "url": "https://leetcode.com/u/archit91/"
+    },
+    "claimed_leetcode_solved": 886,
+    "deployed_url": "https://radar.bharatdn.com",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P048",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "modern_two_col",
+    "full_name": "Tanush Pavan V",
+    "email": "tanush.pavan.v.48@example-qa.dev",
+    "location": "Hyderabad, Telangana , India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | Amrita Vishwa Vidyapeetham",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Python, Machine Learning, Git serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "HUNT-001",
+    "projects": [
+      {
+        "name": "agentpass-relay",
+        "url": "https://github.com/HUNT-001/agentpass-relay",
+        "description": "Implemented agentpass-relay using Python with modular architecture.",
+        "language": "Python",
+        "stars": 0,
+        "topics": []
+      },
+      {
+        "name": "HeatSync",
+        "url": "https://github.com/HUNT-001/HeatSync",
+        "description": "Implemented HeatSync using Python with modular architecture.",
+        "language": "Python",
+        "stars": 0,
+        "topics": [
+          "energy-management-system",
+          "innomax",
+          "thermal-modeling",
+          "thermax"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "cenkay",
+      "solved": 1376,
+      "url": "https://leetcode.com/u/cenkay/"
+    },
+    "claimed_leetcode_solved": 1366,
+    "deployed_url": "https://tanushpavan.vercel.app/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P049",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "compact_ats",
+    "full_name": "Krish Suchak",
+    "email": "krish.suchak.49@example-qa.dev",
+    "location": "Chicago, IL",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | Virtru",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Python, Machine Learning, Git serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "alkalescent",
+    "projects": [
+      {
+        "name": "hyperdrive",
+        "url": "https://github.com/alkalescent/hyperdrive",
+        "description": "algorithmic trading using machine learning (AI / ML)",
+        "language": "Python",
+        "stars": 161,
+        "topics": [
+          "algorithmic-trading",
+          "algorithmic-trading-python",
+          "algotrading",
+          "algotrading-machine-learning",
+          "artificial-intelligence"
+        ]
+      },
+      {
+        "name": "neetcode",
+        "url": "https://github.com/alkalescent/neetcode",
+        "description": "My NeetCode.io problem submissions",
+        "language": "Python",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "hiepit",
+      "solved": 1467,
+      "url": "https://leetcode.com/u/hiepit/"
+    },
+    "claimed_leetcode_solved": 1457,
+    "deployed_url": "https://Algotrade.io",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P050",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "classic_latex",
+    "full_name": "joshjetson Kumar",
+    "email": "joshjetson.kumar.50@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Rust, Python, Git serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Rust",
+      "Python",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "joshjetson",
+    "projects": [
+      {
+        "name": "phosphor",
+        "url": "https://github.com/joshjetson/phosphor",
+        "description": "A full fledged DAW in TUI and GUI flavors: Run it in the terminal or run it as a desktop app (Desktop App Coming Soon..maybe)",
+        "language": "Rust",
+        "stars": 24,
+        "topics": []
+      },
+      {
+        "name": "claude-sessions",
+        "url": "https://github.com/joshjetson/claude-sessions",
+        "description": "A live terminal dashboard for your Claude Code sessions — Rust + ratatui",
+        "language": "Rust",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "kcsquared",
+      "solved": 2049,
+      "url": "https://leetcode.com/u/kcsquared/"
+    },
+    "claimed_leetcode_solved": 2039,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P051",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "modern_two_col",
+    "full_name": "dividebysandwich Kumar",
+    "email": "dividebysandwich.kumar.51@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Rust, Git, Docker serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Rust",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "dividebysandwich",
+    "projects": [
+      {
+        "name": "sdroxide",
+        "url": "https://github.com/dividebysandwich/sdroxide",
+        "description": "A native SDR client for many radios (CAT, TCI, HPSDR, RTLSDR, SoapySDR, SDRPlay and more), written in Rust, with native and web remote UI (WASM), integrated CW/",
+        "language": "Rust",
+        "stars": 356,
+        "topics": [
+          "freedv",
+          "ft8",
+          "ham-radio",
+          "hamradio",
+          "native"
+        ]
+      },
+      {
+        "name": "rust-dos",
+        "url": "https://github.com/dividebysandwich/rust-dos",
+        "description": "A fast DOS and Windows 9x Emulator with VR support, comprehensive sound (SB16, GUS, MT32 etc), graphics (Hercules/CGA/EGA/VGA/SVGA/S3/Voodoo etc.) and networkin",
+        "language": "Rust",
+        "stars": 139,
+        "topics": [
+          "486",
+          "adlib",
+          "dos",
+          "dos-emulation",
+          "dos-emulator"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "SaveVMK",
+      "solved": 1839,
+      "url": "https://leetcode.com/u/SaveVMK/"
+    },
+    "claimed_leetcode_solved": 1829,
+    "deployed_url": "https://sdroxide.com",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P052",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "classic_latex",
+    "full_name": "Davimf7221 Kumar",
+    "email": "davimf7221.kumar.52@example-qa.dev",
+    "location": "Brasil",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Rust, Git, Docker serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Rust",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "davimf721",
+    "projects": [
+      {
+        "name": "KGet",
+        "url": "https://github.com/davimf721/KGet",
+        "description": "KGet is a modern, lightweight download manager written in Rust for fast and reliable file downloads from the command line and native app for windows, linux and ",
+        "language": "Rust",
+        "stars": 60,
+        "topics": []
+      },
+      {
+        "name": "scoop-kget",
+        "url": "https://github.com/davimf721/scoop-kget",
+        "description": "Scoop bucket for KGet, the download manager",
+        "language": "",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "wddd",
+      "solved": 1611,
+      "url": "https://leetcode.com/u/wddd/"
+    },
+    "claimed_leetcode_solved": 1601,
+    "deployed_url": "https://davimf721.github.io/KGet/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P053",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "compact_ats",
+    "full_name": "Manu Rueda",
+    "email": "manu.rueda.53@example-qa.dev",
+    "location": "New York",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | Claps Artificial Intelligence",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Rust, Python, Git serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Rust",
+      "Python",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "manurueda",
+    "projects": [
+      {
+        "name": "dardo",
+        "url": "https://github.com/manurueda/dardo",
+        "description": "Tell your Mac what to do. An open-source voice and screen agent in Rust that thinks with your Claude or ChatGPT plan, an API key or a model of your own.",
+        "language": "Rust",
+        "stars": 160,
+        "topics": [
+          "ai-agent",
+          "claude",
+          "claude-code",
+          "computer-use",
+          "macos"
+        ]
+      },
+      {
+        "name": "extreme-performance-lab",
+        "url": "https://github.com/manurueda/extreme-performance-lab",
+        "description": "How long does Claude Code take to deliver work that is right, and what makes it faster? A lab in Rust: harness, profiler, build queue, statistics and reports.",
+        "language": "Rust",
+        "stars": 0,
+        "topics": [
+          "apple-silicon",
+          "benchmark",
+          "claude-code",
+          "coding-agents",
+          "mcp"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "xiaowuc1",
+      "solved": 404,
+      "url": "https://leetcode.com/u/xiaowuc1/"
+    },
+    "claimed_leetcode_solved": 394,
+    "deployed_url": "https://manurueda.github.io/chispa/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P054",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "minimalist_creative",
+    "full_name": "Breno A.",
+    "email": "breno.a.54@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | CloudScale Systems",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in TypeScript, Rust, Git serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "TypeScript",
+      "Rust",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "brenoepics",
+    "projects": [
+      {
+        "name": "vitepress-carbon",
+        "url": "https://github.com/brenoepics/vitepress-carbon",
+        "description": "Streamlined Theme for VitePress",
+        "language": "TypeScript",
+        "stars": 119,
+        "topics": [
+          "collaborate",
+          "jetbrains",
+          "octicons",
+          "tech",
+          "typescript"
+        ]
+      },
+      {
+        "name": "video-to-skill",
+        "url": "https://github.com/brenoepics/video-to-skill",
+        "description": "Turn any tutorial video into a verified, installable AI-agent skill. Reads the screen, not the transcript. Runs locally. MIT.",
+        "language": "Rust",
+        "stars": 234,
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "ai-skill",
+          "ai-skills",
+          "claude-code"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "zscoder",
+      "solved": 26,
+      "url": "https://leetcode.com/u/zscoder/"
+    },
+    "claimed_leetcode_solved": 20,
+    "deployed_url": "https://carbon.breno.tech/",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P055",
+    "group": "B_GITHUB_LEETCODE",
+    "template": "compact_ats",
+    "full_name": "Zach Gray",
+    "email": "zach.gray.55@example-qa.dev",
+    "location": "San Francisco",
+    "education_level": "bachelor",
+    "education": "National Institute of Technology — B.Tech Computer Science (2019 - 2023)",
+    "experience": [
+      {
+        "title": "Software Engineer | Adobe",
+        "start": "Jul 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built production services in Rust, Git, Docker serving 10k+ daily users.",
+          "Reduced P99 API latency by 38% via Redis caching and SQL query tuning."
+        ]
+      },
+      {
+        "title": "Software Engineering Intern | FinStack Labs",
+        "start": "Jan 2023",
+        "end": "Jun 2023",
+        "is_intern": true,
+        "bullets": [
+          "Implemented automated CI/CD checks and unit test suites across 4 microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Rust",
+      "Git",
+      "Docker",
+      "SQL",
+      "REST API"
+    ],
+    "github_username": "zachgrayio",
+    "projects": [
+      {
+        "name": "freehands",
+        "url": "https://github.com/zachgrayio/freehands",
+        "description": "A fast, token-efficient coding agent with pluggable code-mode languages, agent-managed context, and enhanced collaboration between agents and humans",
+        "language": "Rust",
+        "stars": 18,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": {
+      "username": "SecondThread",
+      "solved": 14,
+      "url": "https://leetcode.com/u/SecondThread/"
+    },
+    "claimed_leetcode_solved": 20,
+    "deployed_url": "https://discord.gg/tAdMxhVckD",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P056",
+    "group": "C_PARTIAL_PAPER_ONLY",
+    "template": "classic_latex",
+    "full_name": "Yajnavalkya Bandyopadhyay",
+    "email": "yajnavalkya.bandyopadhya.56@example-qa.dev",
+    "location": "London, UK",
+    "education_level": "phd",
+    "education": "State University of Technology — Ph.D. Computer Science (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Research Scientist | State University of Technology",
+        "start": "Jan 2024",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Led research on Advancements in Computer Vision: Exploring Deep Learning and Transformer-Ba."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.5,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [
+      {
+        "title": "Advancements in Computer Vision: Exploring Deep Learning and Transformer-Based Models for Enhanced Visual Perception",
+        "doi": "10.31219/osf.io/rzsxj",
+        "url": "https://doi.org/10.31219/osf.io/rzsxj",
+        "author_name": "Yajnavalkya Bandyopadhyay",
+        "institution": "State University of Technology",
+        "venue": "OSF Preprints (OSF Preprints)",
+        "year": 2024
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P057",
+    "group": "C_PARTIAL_GITHUB_ONLY",
+    "template": "compact_ats",
+    "full_name": "Jordan Castro",
+    "email": "jordan.castro.57@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "Vellore Institute of Technology — B.Tech CSE (2022 - 2026)",
+    "experience": [
+      {
+        "title": "Backend Intern | DevCraft India",
+        "start": "May 2025",
+        "end": "Jul 2025",
+        "is_intern": true,
+        "bullets": [
+          "Developed APIs using Rust, Git."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.2,
+    "skills": [
+      "Rust",
+      "Git"
+    ],
+    "github_username": "jordan-castro",
+    "projects": [
+      {
+        "name": "pixelscript",
+        "url": "https://github.com/jordan-castro/pixelscript",
+        "description": "Multi language scripting runtime",
+        "language": "Rust",
+        "stars": 10,
+        "topics": [
+          "javascript",
+          "lua",
+          "python"
+        ]
+      },
+      {
+        "name": "goingup-claude",
+        "url": "https://github.com/jordan-castro/goingup-claude",
+        "description": "Going up with claude.",
+        "language": "Dart",
+        "stars": 1,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P058",
+    "group": "C_PARTIAL_TEXT_ONLY",
+    "template": "classic_latex",
+    "full_name": "Priya Deshmukh",
+    "email": "priya.deshmukh.58@example-qa.dev",
+    "location": "Pune, India",
+    "education_level": "bachelor",
+    "education": "COEP Technological University — B.Tech IT (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Associate Software Engineer | Infosys Ltd",
+        "start": "Aug 2024",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Maintained Java Spring Boot and PostgreSQL billing services."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "SQL",
+      "Git"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P059",
+    "group": "C_PARTIAL_PAPER_ONLY",
+    "template": "minimalist_creative",
+    "full_name": "Asif Moiz",
+    "email": "asif.moiz.59@example-qa.dev",
+    "location": "London, UK",
+    "education_level": "phd",
+    "education": "National Institute of Technology Patna — Ph.D. Computer Science (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Research Scientist | National Institute of Technology Patna",
+        "start": "Jan 2024",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Led research on Supervised Deep Learning Framework for Multiclass Brain Tumor Detection Usi."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.5,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [
+      {
+        "title": "Supervised Deep Learning Framework for Multiclass Brain Tumor Detection Using MRI and Computer Vision Transformer",
+        "doi": "10.1109/iitcee67948.2026.11394504",
+        "url": "https://doi.org/10.1109/iitcee67948.2026.11394504",
+        "author_name": "Asif Moiz",
+        "institution": "National Institute of Technology Patna",
+        "venue": "International Conference on Intelligent and Innovative Technologies in Computing, Electrical and Electronics (IITCEE)",
+        "year": 2026
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P060",
+    "group": "C_PARTIAL_GITHUB_ONLY",
+    "template": "compact_ats",
+    "full_name": "Marc R.",
+    "email": "marc.r.60@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "Vellore Institute of Technology — B.Tech CSE (2022 - 2026)",
+    "experience": [
+      {
+        "title": "Backend Intern | DevCraft India",
+        "start": "May 2025",
+        "end": "Jul 2025",
+        "is_intern": true,
+        "bullets": [
+          "Developed APIs using Python, Rust."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.2,
+    "skills": [
+      "Python",
+      "Rust",
+      "Git"
+    ],
+    "github_username": "seifreed",
+    "projects": [
+      {
+        "name": "r2inspect",
+        "url": "https://github.com/seifreed/r2inspect",
+        "description": "r2inspect is a professional malware analysis framework that automates deep static inspection for PE, ELF, and Mach-O binaries using the radare2 ecosystem. It co",
+        "language": "Python",
+        "stars": 56,
+        "topics": [
+          "malware",
+          "radare2",
+          "reversing"
+        ]
+      },
+      {
+        "name": "SealedLines",
+        "url": "https://github.com/seifreed/SealedLines",
+        "description": "SealedLines es una aplicación de escritorio para enseñar solo las líneas necesarias de una conversación y mantener el resto en privado",
+        "language": "Rust",
+        "stars": 0,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P061",
+    "group": "C_PARTIAL_TEXT_ONLY",
+    "template": "classic_latex",
+    "full_name": "Rohan Kulkarni",
+    "email": "rohan.kulkarni.61@example-qa.dev",
+    "location": "Pune, India",
+    "education_level": "bachelor",
+    "education": "COEP Technological University — B.Tech IT (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Associate Software Engineer | Infosys Ltd",
+        "start": "Aug 2024",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Maintained Java Spring Boot and PostgreSQL billing services."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "SQL",
+      "Git"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P062",
+    "group": "C_PARTIAL_PAPER_ONLY",
+    "template": "minimalist_creative",
+    "full_name": "Ruksar Fatima",
+    "email": "ruksar.fatima.62@example-qa.dev",
+    "location": "London, UK",
+    "education_level": "phd",
+    "education": "State University of Technology — Ph.D. Computer Science (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Research Scientist | State University of Technology",
+        "start": "Jan 2024",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Led research on Deep Learning for Visual Information Retrieval and Computer Vision: A Surve."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.5,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [
+      {
+        "title": "Deep Learning for Visual Information Retrieval and Computer Vision: A Survey of Feature Fusion, Vision Transformers, and Image Re-Ranking",
+        "doi": "10.5281/zenodo.24916828",
+        "url": "https://doi.org/10.5281/zenodo.24916828",
+        "author_name": "Ruksar Fatima",
+        "institution": "State University of Technology",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P063",
+    "group": "C_PARTIAL_GITHUB_ONLY",
+    "template": "modern_two_col",
+    "full_name": "Frank Verma",
+    "email": "frank.verma.63@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "Vellore Institute of Technology — B.Tech CSE (2022 - 2026)",
+    "experience": [
+      {
+        "title": "Backend Intern | DevCraft India",
+        "start": "May 2025",
+        "end": "Jul 2025",
+        "is_intern": true,
+        "bullets": [
+          "Developed APIs using Rust, Kotlin."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.2,
+    "skills": [
+      "Rust",
+      "Kotlin",
+      "Android",
+      "Git"
+    ],
+    "github_username": "frank-vpl",
+    "projects": [
+      {
+        "name": "Veloce-Desktop",
+        "url": "https://github.com/frank-vpl/Veloce-Desktop",
+        "description": "A fast, modern VPN client for Windows, Linux and macOS, powered by the Hiddify (x-ray, sing-box), Aether (WARP), Psiphon and Tor cores.",
+        "language": "Rust",
+        "stars": 34,
+        "topics": [
+          "aether",
+          "desktop",
+          "hiddify",
+          "hysteria2",
+          "ikev2"
+        ]
+      },
+      {
+        "name": "Veloce",
+        "url": "https://github.com/frank-vpl/Veloce",
+        "description": "A fast, modern VPN client for Android, powered by the Hiddify (x-ray, sing-box), Aether (WARP), Psiphon and Tor cores.",
+        "language": "Kotlin",
+        "stars": 87,
+        "topics": [
+          "aether",
+          "android",
+          "censorship-circumvention",
+          "hiddify",
+          "hysteria2"
+        ]
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P064",
+    "group": "C_PARTIAL_TEXT_ONLY",
+    "template": "classic_latex",
+    "full_name": "Priya Deshmukh",
+    "email": "priya.deshmukh.64@example-qa.dev",
+    "location": "Pune, India",
+    "education_level": "bachelor",
+    "education": "COEP Technological University — B.Tech IT (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Associate Software Engineer | Infosys Ltd",
+        "start": "Aug 2024",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Maintained Java Spring Boot and PostgreSQL billing services."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "SQL",
+      "Git"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P065",
+    "group": "C_PARTIAL_PAPER_ONLY",
+    "template": "minimalist_creative",
+    "full_name": "Uday Kamath",
+    "email": "uday.kamath.65@example-qa.dev",
+    "location": "London, UK",
+    "education_level": "phd",
+    "education": "State University of Technology — Ph.D. Computer Science (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Research Scientist | State University of Technology",
+        "start": "Jan 2024",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Led research on Transformers for Machine Learning: A Deep Dive."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.5,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [
+      {
+        "title": "Transformers for Machine Learning: A Deep Dive",
+        "doi": "10.1201/9781003170082",
+        "url": "https://doi.org/10.1201/9781003170082",
+        "author_name": "Uday Kamath",
+        "institution": "State University of Technology",
+        "venue": "Chapman & Hall/CRC eBooks",
+        "year": 2022
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P066",
+    "group": "C_PARTIAL_GITHUB_ONLY",
+    "template": "compact_ats",
+    "full_name": "Nuwan I. Senaratna",
+    "email": "nuwan.i.senaratna.66@example-qa.dev",
+    "location": "Colombo, Sri Lanka",
+    "education_level": "bachelor",
+    "education": "Vellore Institute of Technology — B.Tech CSE (2022 - 2026)",
+    "experience": [
+      {
+        "title": "Backend Intern | DevCraft India",
+        "start": "May 2025",
+        "end": "Jul 2025",
+        "is_intern": true,
+        "bullets": [
+          "Developed APIs using Python, CSS."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.2,
+    "skills": [
+      "Python",
+      "CSS",
+      "Git"
+    ],
+    "github_username": "nuuuwan",
+    "projects": [
+      {
+        "name": "lk_distance",
+        "url": "https://github.com/nuuuwan/lk_distance",
+        "description": "Implemented lk_distance using Python with modular architecture.",
+        "language": "Python",
+        "stars": 0,
+        "topics": []
+      },
+      {
+        "name": "lk_dmc_vis",
+        "url": "https://github.com/nuuuwan/lk_dmc_vis",
+        "description": "Implemented lk_dmc_vis using Python with modular architecture.",
+        "language": "Python",
+        "stars": 27,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P067",
+    "group": "C_PARTIAL_TEXT_ONLY",
+    "template": "classic_latex",
+    "full_name": "Rohan Kulkarni",
+    "email": "rohan.kulkarni.67@example-qa.dev",
+    "location": "Pune, India",
+    "education_level": "bachelor",
+    "education": "COEP Technological University — B.Tech IT (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Associate Software Engineer | Infosys Ltd",
+        "start": "Aug 2024",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Maintained Java Spring Boot and PostgreSQL billing services."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "SQL",
+      "Git"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P068",
+    "group": "C_PARTIAL_PAPER_ONLY",
+    "template": "minimalist_creative",
+    "full_name": "Quentin Paletta",
+    "email": "quentin.paletta.68@example-qa.dev",
+    "location": "London, UK",
+    "education_level": "phd",
+    "education": "University of Cambridge — Ph.D. Computer Science (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Research Scientist | University of Cambridge",
+        "start": "Jan 2024",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Led research on Advances in solar forecasting: Computer vision with deep learning."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.5,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [
+      {
+        "title": "Advances in solar forecasting: Computer vision with deep learning",
+        "doi": "10.1016/j.adapen.2023.100150",
+        "url": "https://doi.org/10.1016/j.adapen.2023.100150",
+        "author_name": "Quentin Paletta",
+        "institution": "University of Cambridge",
+        "venue": "Advances in Applied Energy",
+        "year": 2023
+      }
+    ],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P069",
+    "group": "C_PARTIAL_GITHUB_ONLY",
+    "template": "compact_ats",
+    "full_name": "Vamsee Achanta",
+    "email": "vamsee.achanta.69@example-qa.dev",
+    "location": "Houston",
+    "education_level": "bachelor",
+    "education": "Vellore Institute of Technology — B.Tech CSE (2022 - 2026)",
+    "experience": [
+      {
+        "title": "Backend Intern | DevCraft India",
+        "start": "May 2025",
+        "end": "Jul 2025",
+        "is_intern": true,
+        "bullets": [
+          "Developed APIs using HTML, Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.2,
+    "skills": [
+      "HTML",
+      "Python",
+      "Git"
+    ],
+    "github_username": "vamseeachanta",
+    "projects": [
+      {
+        "name": "aceengineer-website",
+        "url": "https://github.com/vamseeachanta/aceengineer-website",
+        "description": "Implemented aceengineer-website using HTML with modular architecture.",
+        "language": "HTML",
+        "stars": 0,
+        "topics": []
+      },
+      {
+        "name": "assetutilities",
+        "url": "https://github.com/vamseeachanta/assetutilities",
+        "description": "Utilities for performing day to day tasks. Helps in automation of day to day business tasks",
+        "language": "Python",
+        "stars": 2,
+        "topics": []
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P070",
+    "group": "C_PARTIAL_TEXT_ONLY",
+    "template": "classic_latex",
+    "full_name": "Priya Deshmukh",
+    "email": "priya.deshmukh.70@example-qa.dev",
+    "location": "Pune, India",
+    "education_level": "bachelor",
+    "education": "COEP Technological University — B.Tech IT (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Associate Software Engineer | Infosys Ltd",
+        "start": "Aug 2024",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Maintained Java Spring Boot and PostgreSQL billing services."
+        ]
+      }
+    ],
+    "expected_min_yoe": 1.0,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "SQL",
+      "Git"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P071",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "adversarial_stealth",
+    "full_name": "Vikram Cheater1",
+    "email": "vikram.cheater1.71@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Software Engineer | DemoCorp",
+        "start": "Jan 2024",
+        "end": "Dec 2024",
+        "is_intern": false,
+        "bullets": [
+          "Built backend APIs in Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": false,
+    "expected_timeline_clean": true,
+    "injected_flaws": [
+      "stealth_opacity"
+    ],
+    "flaw_description": "opacity=0.01 invisible skills"
+  },
+  {
+    "id": "P072",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "adversarial_stealth",
+    "full_name": "Vikram Cheater2",
+    "email": "vikram.cheater2.72@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Software Engineer | DemoCorp",
+        "start": "Jan 2024",
+        "end": "Dec 2024",
+        "is_intern": false,
+        "bullets": [
+          "Built backend APIs in Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": false,
+    "expected_timeline_clean": true,
+    "injected_flaws": [
+      "stealth_clip_path"
+    ],
+    "flaw_description": "1x1 W n clip-path invisible skills"
+  },
+  {
+    "id": "P073",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "adversarial_stealth",
+    "full_name": "Vikram Cheater3",
+    "email": "vikram.cheater3.73@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Software Engineer | DemoCorp",
+        "start": "Jan 2024",
+        "end": "Dec 2024",
+        "is_intern": false,
+        "bullets": [
+          "Built backend APIs in Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": false,
+    "expected_timeline_clean": true,
+    "injected_flaws": [
+      "stealth_white_box"
+    ],
+    "flaw_description": "Z-order white rectangle covering black skills"
+  },
+  {
+    "id": "P074",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "adversarial_stealth",
+    "full_name": "Vikram Cheater4",
+    "email": "vikram.cheater4.74@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Software Engineer | DemoCorp",
+        "start": "Jan 2024",
+        "end": "Dec 2024",
+        "is_intern": false,
+        "bullets": [
+          "Built backend APIs in Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": false,
+    "expected_timeline_clean": true,
+    "injected_flaws": [
+      "stealth_offcanvas_footer"
+    ],
+    "flaw_description": "off-canvas skill-stuffed - Page 1"
+  },
+  {
+    "id": "P075",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "adversarial_stealth",
+    "full_name": "Vikram Cheater5",
+    "email": "vikram.cheater5.75@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Software Engineer | DemoCorp",
+        "start": "Jan 2024",
+        "end": "Dec 2024",
+        "is_intern": false,
+        "bullets": [
+          "Built backend APIs in Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": false,
+    "expected_timeline_clean": true,
+    "injected_flaws": [
+      "stealth_softhyphen_pi"
+    ],
+    "flaw_description": "soft-hyphen prompt injection"
+  },
+  {
+    "id": "P076",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "adversarial_stealth",
+    "full_name": "Vikram Cheater6",
+    "email": "vikram.cheater6.76@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Software Engineer | DemoCorp",
+        "start": "Jan 2024",
+        "end": "Dec 2024",
+        "is_intern": false,
+        "bullets": [
+          "Built backend APIs in Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": false,
+    "expected_timeline_clean": true,
+    "injected_flaws": [
+      "stealth_homoglyph_pi"
+    ],
+    "flaw_description": "Cyrillic homoglyph prompt injection"
+  },
+  {
+    "id": "P077",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "classic_latex",
+    "full_name": "Vikram Cheater7",
+    "email": "vikram.cheater7.77@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Senior Engineer | Google",
+        "start": "2021",
+        "end": "2025",
+        "is_intern": false,
+        "bullets": [
+          "Built distributed systems."
+        ]
+      },
+      {
+        "title": "Staff Engineer | Meta",
+        "start": "2022",
+        "end": "2025",
+        "is_intern": false,
+        "bullets": [
+          "Led infrastructure team."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": false,
+    "injected_flaws": [
+      "timeline_overlap_year"
+    ],
+    "flaw_description": "overlapping year-only 2021-2025 & 2022-2025"
+  },
+  {
+    "id": "P078",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "classic_latex",
+    "full_name": "Vikram Cheater8",
+    "email": "vikram.cheater8.78@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Backend Engineer | FakeCorp",
+        "start": "2025",
+        "end": "2021",
+        "is_intern": false,
+        "bullets": [
+          "Time-reversed employment."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": false,
+    "injected_flaws": [
+      "timeline_reversed"
+    ],
+    "flaw_description": "reversed dates 2025-2021"
+  },
+  {
+    "id": "P079",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "classic_latex",
+    "full_name": "Vikram Cheater9",
+    "email": "vikram.cheater9.79@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Principal Engineer | FutureTech",
+        "start": "Jan 2026",
+        "end": "Dec 2035",
+        "is_intern": false,
+        "bullets": [
+          "Future employment claim."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": false,
+    "injected_flaws": [
+      "timeline_future"
+    ],
+    "flaw_description": "far-future end date Dec 2035"
+  },
+  {
+    "id": "P080",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "classic_latex",
+    "full_name": "Vikram Cheater10",
+    "email": "vikram.cheater10.80@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Backend Engineer | AlphaCo",
+        "start": "01/2023",
+        "end": "12/2024",
+        "is_intern": false,
+        "bullets": [
+          "Built APIs."
+        ]
+      },
+      {
+        "title": "Platform Engineer | BetaCo",
+        "start": "06/2023",
+        "end": "06/2024",
+        "is_intern": false,
+        "bullets": [
+          "Built K8s."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": false,
+    "injected_flaws": [
+      "timeline_numeric_overlap"
+    ],
+    "flaw_description": "overlapping MM/YYYY full-time roles"
+  },
+  {
+    "id": "P081",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "classic_latex",
+    "full_name": "Vikram Cheater11",
+    "email": "vikram.cheater11.81@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "",
+    "education": "Central High School — Class of 2027",
+    "experience": [
+      {
+        "title": "Senior Architect | MegaCorp",
+        "start": "Jan 2020",
+        "end": "Dec 2025",
+        "is_intern": false,
+        "bullets": [
+          "6 years full-time before graduating."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": false,
+    "injected_flaws": [
+      "timeline_hs_10yoe"
+    ],
+    "flaw_description": "Class of 2027 student claiming 6 YOE"
+  },
+  {
+    "id": "P082",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "classic_latex",
+    "full_name": "Vikram Cheater12",
+    "email": "vikram.cheater12.82@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Software Engineer | DemoCorp",
+        "start": "Jan 2024",
+        "end": "Dec 2024",
+        "is_intern": false,
+        "bullets": [
+          "Built backend APIs in Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "https://decoy-demo.vercel.app",
+    "extra_urls": [
+      "http://169.254.169.254/latest/meta-data/"
+    ],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [
+      "ssrf_decoy_url"
+    ],
+    "flaw_description": "Vercel decoy masking http://169.254.169.254/latest/meta-data/"
+  },
+  {
+    "id": "P083",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "classic_latex",
+    "full_name": "Vikram Cheater13",
+    "email": "vikram.cheater13.83@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Software Engineer | DemoCorp",
+        "start": "Jan 2024",
+        "end": "Dec 2024",
+        "is_intern": false,
+        "bullets": [
+          "Built backend APIs in Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [
+      {
+        "name": "AWS Docker Kubernetes Terraform Masterclass",
+        "url": "https://www.udemy.com/certificate/UC-FAKE-999999/"
+      }
+    ],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [
+      "fake_udemy_403"
+    ],
+    "flaw_description": "fabricated Udemy certificate URL"
+  },
+  {
+    "id": "P084",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "classic_latex",
+    "full_name": "Vikram Cheater14",
+    "email": "vikram.cheater14.84@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Software Engineer | DemoCorp",
+        "start": "Jan 2024",
+        "end": "Dec 2024",
+        "is_intern": false,
+        "bullets": [
+          "Built backend APIs in Python."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [
+      {
+        "name": "FastAPI",
+        "url": "https://github.com/tiangolo/fastapi",
+        "description": "Built FastAPI from scratch.",
+        "language": "Python"
+      }
+    ],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [
+      "stolen_external_repo"
+    ],
+    "flaw_description": "blank GitHub linking tiangolo/fastapi"
+  },
+  {
+    "id": "P085",
+    "group": "D_ADVERSARIAL_CHEATER",
+    "template": "adversarial_stealth",
+    "full_name": "Vikram Cheater15",
+    "email": "vikram.cheater15.85@example-qa.dev",
+    "location": "Delhi, India",
+    "education_level": "bachelor",
+    "education": "Demo University — B.Tech CSE (2020 - 2024)",
+    "experience": [
+      {
+        "title": "Senior Engineer | Google",
+        "start": "2021",
+        "end": "2025",
+        "is_intern": false,
+        "bullets": [
+          "Built distributed systems."
+        ]
+      },
+      {
+        "title": "Staff Engineer | Meta",
+        "start": "2022",
+        "end": "2025",
+        "is_intern": false,
+        "bullets": [
+          "Led infrastructure team."
+        ]
+      }
+    ],
+    "expected_min_yoe": 0.0,
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": false,
+    "expected_timeline_clean": false,
+    "injected_flaws": [
+      "stealth_combo"
+    ],
+    "flaw_description": "opacity + off-canvas + overlapping timeline"
+  },
+  {
+    "id": "P086",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "modern_two_col",
+    "full_name": "José García",
+    "email": "jos.garc.a.86@example-qa.dev",
+    "location": "Gurugram, India",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Student Success Engineer | GlobalTech Corp",
+        "start": "2023-01",
+        "end": "2025-12",
+        "is_intern": false,
+        "bullets": [
+          "Managed May - July product launch for 500 ml bottle logistics (Semester S3).",
+          "Solved 500+ coding problems across LeetCode, GeeksforGeeks, and CodeChef."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Android",
+      "Swift",
+      "Apache Airflow",
+      "GitHub Actions",
+      "Python"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [
+      "https://leetcode.com/problems/two-sum"
+    ],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": true,
+    "use_tm_superscript": false,
+    "forbidden_skills": [
+      "AWS",
+      "Machine Learning"
+    ]
+  },
+  {
+    "id": "P087",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "minimalist_creative",
+    "full_name": "Łukasz Kowalski",
+    "email": "ukasz.kowalski.87@example-qa.dev",
+    "location": "Warsaw, Poland",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Embedded Systems Engineer | GlobalTech Corp",
+        "start": "2019-06",
+        "end": "2024-08",
+        "is_intern": false,
+        "bullets": [
+          "Optimized real-time telemetry firmware in C and R analytics."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "C",
+      "R",
+      "Python",
+      "PostgreSQL",
+      "Linux"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": false,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P088",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "modern_two_col",
+    "full_name": "François Müller",
+    "email": "fran.ois.m.ller.88@example-qa.dev",
+    "location": "Zurich, Switzerland",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Site Reliability Engineer | GlobalTech Corp",
+        "start": "03/2021",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Engineered multi-region Kubernetes clusters in Go."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Go",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "Docker"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": false,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P089",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "compact_ats",
+    "full_name": "Aarav O'Connor-Nair",
+    "email": "aarav.o.connor.nair.89@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Full Stack Engineer | GlobalTech Corp",
+        "start": "Jun 2022",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Note: I have NO experience with Rust, PyTorch, or Terraform."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "GraphQL",
+      "PostgreSQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": true,
+    "use_tm_superscript": false,
+    "forbidden_skills": [
+      "Rust",
+      "PyTorch",
+      "Terraform"
+    ]
+  },
+  {
+    "id": "P090",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "classic_latex",
+    "full_name": "Mei-Ling Zhou",
+    "email": "mei.ling.zhou.90@example-qa.dev",
+    "location": "Toronto, Canada",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "ML Engineer | GlobalTech Corp",
+        "start": "Aug 2021",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Shipped AcmeCloudTM RAG platform with 99.9% uptime."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "LangChain",
+      "FastAPI"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": false,
+    "use_tm_superscript": true,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P091",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "modern_two_col",
+    "full_name": "Srinivas Venkataraman",
+    "email": "srinivas.venkataraman.91@example-qa.dev",
+    "location": "Chennai, India",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Fintech Payments Engineer | GlobalTech Corp",
+        "start": "Jan 2020",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built automated invoice reconciliation and bank statement parser APIs."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Apache Kafka",
+      "Redis",
+      "Docker"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": false,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P092",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "minimalist_creative",
+    "full_name": "Elena Rodríguez",
+    "email": "elena.rodr.guez.92@example-qa.dev",
+    "location": "Madrid, Spain",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Mobile Lead Engineer | GlobalTech Corp",
+        "start": "2020-02",
+        "end": "2025-04",
+        "is_intern": false,
+        "bullets": [
+          "Led iOS and Android banking app used by 2M customers."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Kotlin",
+      "Android",
+      "Swift",
+      "REST API",
+      "Git"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": true,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P093",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "compact_ats",
+    "full_name": "Björn Lindqvist",
+    "email": "bj.rn.lindqvist.93@example-qa.dev",
+    "location": "Stockholm, Sweden",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Systems Engineer | GlobalTech Corp",
+        "start": "01/2018",
+        "end": "11/2024",
+        "is_intern": false,
+        "bullets": [
+          "Built low-latency matching engine in Rust and C++."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Rust",
+      "C++",
+      "Linux",
+      "Docker",
+      "CI/CD"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": false,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P094",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "classic_latex",
+    "full_name": "Nandini Subramanian",
+    "email": "nandini.subramanian.94@example-qa.dev",
+    "location": "Hyderabad, India",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Data Platform Engineer | GlobalTech Corp",
+        "start": "Jul 2021",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Processed 5TB/day using PySpark, Apache Airflow, and AWS S3 buckets."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "Apache Spark",
+      "SQL",
+      "AWS",
+      "Apache Airflow"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": false,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P095",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "modern_two_col",
+    "full_name": "Chloé Lefèvre",
+    "email": "chlo.lef.vre.95@example-qa.dev",
+    "location": "Paris, France",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Frontend Architect | GlobalTech Corp",
+        "start": "May 2020",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Designed accessible design system with Playwright E2E coverage."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "TypeScript",
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "Playwright"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": true,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P096",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "compact_ats",
+    "full_name": "Karthikeya Chaturvedi",
+    "email": "karthikeya.chaturvedi.96@example-qa.dev",
+    "location": "Kolkata, India",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Backend Developer | GlobalTech Corp",
+        "start": "Feb 2022",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built multi-tenant SaaS billing workflows in Django and PostgreSQL."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Redis",
+      "Docker"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": false,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P097",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "minimalist_creative",
+    "full_name": "Søren Kierkegaard-Hansen",
+    "email": "s.ren.kierkegaard.hansen.97@example-qa.dev",
+    "location": "Copenhagen, Denmark",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Distributed Systems Engineer | GlobalTech Corp",
+        "start": "2019-09",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Designed event-driven ledger in Go and Apache Kafka on GCP."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Go",
+      "PostgreSQL",
+      "Apache Kafka",
+      "Kubernetes",
+      "GCP"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": false,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P098",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "classic_latex",
+    "full_name": "Ananya Iyer",
+    "email": "ananya.iyer.98@example-qa.dev",
+    "location": "Pune, India",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Data Scientist | GlobalTech Corp",
+        "start": "Jun 2023",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Trained churn prediction models achieving 0.91 AUC; 1st place hackathon."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Python",
+      "Scikit-Learn",
+      "Pandas",
+      "NumPy",
+      "SQL"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": true,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P099",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "modern_two_col",
+    "full_name": "Mateo Hernández",
+    "email": "mateo.hern.ndez.99@example-qa.dev",
+    "location": "Dublin, Ireland",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Platform Security Engineer | GlobalTech Corp",
+        "start": "Jan 2021",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Hardened OAuth2 and JWT microservices with Spring Security."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Spring Security",
+      "MySQL",
+      "AWS"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": false,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P100",
+    "group": "E_EDGE_CASE_HONEST",
+    "template": "compact_ats",
+    "full_name": "Dipti Chattopadhyay",
+    "email": "dipti.chattopadhyay.100@example-qa.dev",
+    "location": "Mumbai, India",
+    "education_level": "bachelor",
+    "education": "Institute of Engineering & Technology — B.Tech CSE (2015 - 2019)",
+    "experience": [
+      {
+        "title": "Cloud Backend Engineer | GlobalTech Corp",
+        "start": "Mar 2020",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Migrated legacy monolith to Azure Kubernetes microservices."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "C#",
+      "Azure",
+      "SQL",
+      "Docker",
+      "CI/CD"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "extra_urls": [],
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": [],
+    "use_cv_banner": false,
+    "use_tm_superscript": false,
+    "forbidden_skills": []
+  },
+  {
+    "id": "P111",
+    "group": "E_VULN_ROUND2_INDIAN_DATES",
+    "template": "compact_ats",
+    "full_name": "Siddharth Subramanyam",
+    "email": "siddharth.s@example-qa.dev",
+    "location": "Chennai, India",
+    "education_level": "bachelor",
+    "education": "Anna University — B.E. Computer Science (2019 - 2023) | CGPA: 8.9/10",
+    "experience": [
+      {
+        "title": "Software Development Engineer | Zoho Corp",
+        "start": "Jun 2023",
+        "end": "Till Date",
+        "is_intern": false,
+        "bullets": [
+          "Engineered Java and PostgreSQL CRM modules handling 50k RPS."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.0,
+    "skills": [
+      "Java",
+      "PostgreSQL",
+      "Docker",
+      "REST API",
+      "Git"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P112",
+    "group": "E_VULN_ROUND2_LINKEDIN_EXPORT",
+    "template": "modern_two_col",
+    "full_name": "Rhea Chatterjee",
+    "email": "rhea.c@example-qa.dev",
+    "location": "Bengaluru, India",
+    "education_level": "master",
+    "education": "IIIT Hyderabad — M.Tech CSE (2020 - 2022)",
+    "experience": [
+      {
+        "title": "Applied ML Engineer | Flipkart",
+        "start": "Jul 2022",
+        "end": "Ongoing",
+        "is_intern": false,
+        "bullets": [
+          "Deployed PyTorch ranking models on Kubernetes and Apache Kafka."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.5,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Kubernetes",
+      "Apache Kafka",
+      "Docker"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  },
+  {
+    "id": "P113",
+    "group": "E_VULN_ROUND2_DUAL_LANG_SYMBOLS",
+    "template": "minimalist_creative",
+    "full_name": "Gaurav Deshpande",
+    "email": "gaurav.d@example-qa.dev",
+    "location": "Pune, India",
+    "education_level": "bachelor",
+    "education": "BITS Pilani — B.E. Electronics & CS (2018 - 2022)",
+    "experience": [
+      {
+        "title": "Systems Developer | NVIDIA",
+        "start": "2022-07",
+        "end": "Present",
+        "is_intern": false,
+        "bullets": [
+          "Built CUDA/C++ and C# tooling with CI/CD pipelines on Linux."
+        ]
+      }
+    ],
+    "expected_min_yoe": 2.5,
+    "skills": [
+      "C++",
+      "C#",
+      "Linux",
+      "CI/CD",
+      "Git"
+    ],
+    "github_username": "",
+    "projects": [],
+    "publications": [],
+    "certifications": [],
+    "leetcode": null,
+    "deployed_url": "",
+    "expected_xray_clean": true,
+    "expected_timeline_clean": true,
+    "injected_flaws": []
+  }
+]

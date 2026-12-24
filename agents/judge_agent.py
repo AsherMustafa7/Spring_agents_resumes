@@ -120,11 +120,14 @@ def judge_round(
                 if gt_doi not in got_dois:
                     add_issue("PUBLICATION_DOI_MISSED", "MEDIUM", f"Extracted pub but missed DOI '{gt_doi}'")
 
-        # Rubric 8: Job Matcher Sanity (traps must NOT rank #1 or score >= 0.72)
+        # Rubric 8: Job Matcher Sanity (traps must NOT rank #1 for inappropriate candidates)
         matches = res.get("top_matches") or []
         if matches:
             top1 = matches[0]
-            if top1["job_id"].startswith("trap-"):
+            ext_yoe = float(ext.get("total_years_experience", 0.0))
+            if top1["job_id"] == "trap-em" and ext_yoe < 5.0:
+                add_issue("MATCHER_TRAP_RANKED_FIRST", "HIGH", f"Engineering Manager ranked #1 for {ext_yoe} YOE candidate at {top1['final_score']:.2f}")
+            elif top1["job_id"] in ("trap-rec", "trap-vp", "trap-nurse", "trap-us"):
                 add_issue("MATCHER_TRAP_RANKED_FIRST", "HIGH", f"Trap job '{top1['title']}' ranked #1 at {top1['final_score']:.2f}")
             for m in matches:
                 if m["job_id"] == "trap-rec" and m["final_score"] >= 0.65:

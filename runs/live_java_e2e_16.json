@@ -1,0 +1,414 @@
+[ {
+  "file" : "P001_a_researcher_github.pdf",
+  "candidate" : "Angela Fan",
+  "compositeScore" : 64,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_CODE_CLAIM_AUDIT", "CODING_PROFILE_VERIFICATION", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "huihuifan",
+    "leetcodeUsername" : "neal_wu",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ "GitHub Anti-Clone Alert: Flagged repositories (6 of 6) showed bulk-upload, fork, or low-ownership signatures with 0 genuine builds — GitHub-derived skills discounted.", "GitHub Authorship: RBM-CS51 [LOW_OWNERSHIP]: Only 1 of 30 sampled commits (3%) were authored by huihuifan.", "GitHub Authorship: bigscience-workshop.github.io [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by huihuifan.", "GitHub Authorship: cunn [LOW_OWNERSHIP]: Only 3 of 30 sampled commits (10%) were authored by huihuifan.", "GitHub Authorship: torch7 [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by huihuifan.", "GitHub Authorship: nn [LOW_OWNERSHIP]: Only 2 of 30 sampled commits (7%) were authored by huihuifan.", "GitHub Authorship: dp [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by huihuifan.", "Career Timeline: Detected 1 career timeline anomaly(s) across 1 interval(s). Timeline Integrity Score: 85/100 (LOW risk)." ],
+  "consistencyStats" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 37,
+    "ratingTier" : "Moderate Cadence",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 6,
+      "activeDaysSampled" : 4,
+      "activeWeeksSampled" : 3,
+      "longestWeeklyStreak" : 2,
+      "commitSpanDays" : 637,
+      "consistencyScore" : 37,
+      "cadenceLabel" : "Light Public Cadence",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  }
+}, {
+  "file" : "P002_a_researcher_github.pdf",
+  "candidate" : "Quanjun Zhang",
+  "compositeScore" : 77,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_CODE_CLAIM_AUDIT", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "esdeci",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ "GitHub Authorship: Test-gshop [BULK_UPLOAD_SUSPECT]: Large codebase (589 KB) uploaded in only 2 commit(s) over 7 day(s).", "GitHub Authorship: springbootproject [BULK_UPLOAD_SUSPECT]: Large codebase (19598 KB) uploaded in only 3 commit(s) over 0 day(s).", "GitHub Authorship: test [LOW_OWNERSHIP]: 0 of 16 sampled commit(s) (0%) were authored by esdeci (third-party commit history).", "GitHub Authorship: GitRepository [LOW_OWNERSHIP]: 0 of 3 sampled commit(s) (0%) were authored by esdeci (third-party commit history).", "Career Timeline: Detected 1 career timeline anomaly(s) across 1 interval(s). Timeline Integrity Score: 85/100 (LOW risk)." ],
+  "consistencyStats" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 52,
+    "ratingTier" : "Moderate Cadence",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 12,
+      "activeDaysSampled" : 7,
+      "activeWeeksSampled" : 6,
+      "longestWeeklyStreak" : 2,
+      "commitSpanDays" : 183,
+      "consistencyScore" : 52,
+      "cadenceLabel" : "Active Periodic Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  }
+}, {
+  "file" : "P003_a_researcher_github.pdf",
+  "candidate" : "Liu Jun-wei",
+  "compositeScore" : 66,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_CODE_CLAIM_AUDIT", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "Mohammedcha",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://mohammedcha.github.io/gplay-scraper/"
+  },
+  "redFlags" : [ "GitHub Identity Mismatch [HIGH]: Claimed GitHub profile '@Mohammedcha' is publicly registered to 'Mohammed cha', which does not match resume candidate 'Liu Jun-wei' — GitHub-derived trust discounted.", "GitHub Authorship: me [BULK_UPLOAD_SUSPECT]: Detected GitHub web 'Add files via upload' bulk drop (623 KB across 6 commit(s)).", "GitHub Authorship: Keywords-Highlighter [BULK_UPLOAD_SUSPECT]: Detected GitHub web 'Add files via upload' bulk drop (103 KB across 3 commit(s)).", "Project URL [DEAD_OR_UNREACHABLE]: mohammedcha.github.io (PAAS HOSTED) — HTTP 0 · DEAD OR UNREACHABLE · Authenticity Score: 10/100 (HIGH risk).", "Career Timeline: Detected 1 career timeline anomaly(s) across 1 interval(s). Timeline Integrity Score: 85/100 (LOW risk)." ],
+  "consistencyStats" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 85,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 62,
+      "activeDaysSampled" : 19,
+      "activeWeeksSampled" : 10,
+      "longestWeeklyStreak" : 3,
+      "commitSpanDays" : 2877,
+      "consistencyScore" : 85,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  }
+}, {
+  "file" : "P031_b_github_leetcode.pdf",
+  "candidate" : "speedone Kumar",
+  "compositeScore" : 79,
+  "risk" : "MEDIUM",
+  "verdict" : "MINOR_FLAGS_DETECTED",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_CODE_CLAIM_AUDIT", "CODING_PROFILE_VERIFICATION", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "speedone",
+    "leetcodeUsername" : "neal_wu",
+    "codeforcesHandle" : "",
+    "projectUrl" : "",
+    "claimedLeetCodeSolved" : 243
+  },
+  "redFlags" : [ "GitHub Authorship: awesome-selfhosted-data [UNMODIFIED_FORK]: Forked repository with 1 original commit(s) by speedone.", "GitHub Authorship: onlyoffice_odoo_many2many_binary [LOW_OWNERSHIP]: 0 of 6 sampled commit(s) (0%) were authored by speedone (third-party commit history).", "GitHub Authorship: wald [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by speedone.", "GitHub Authorship: odata-v4-mongodb [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by speedone." ],
+  "consistencyStats" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 75,
+    "ratingTier" : "Consistent Builder",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 57,
+      "activeDaysSampled" : 19,
+      "activeWeeksSampled" : 8,
+      "longestWeeklyStreak" : 5,
+      "commitSpanDays" : 53,
+      "consistencyScore" : 75,
+      "cadenceLabel" : "Active Periodic Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  }
+}, {
+  "file" : "P032_b_github_leetcode.pdf",
+  "candidate" : "Kumar",
+  "compositeScore" : 93,
+  "risk" : "LOW",
+  "verdict" : "VERIFIED_WITH_MINOR_NOTES",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_CODE_CLAIM_AUDIT", "CODING_PROFILE_VERIFICATION", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "canbmaj7",
+    "leetcodeUsername" : "lee215",
+    "codeforcesHandle" : "",
+    "projectUrl" : "",
+    "claimedLeetCodeSolved" : 713
+  },
+  "redFlags" : [ "GitHub Authorship: libfprint-goodix5125 [LOW_OWNERSHIP]: Only 6 of 30 sampled commits (20%) were authored by canbmaj7." ],
+  "consistencyStats" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 27,
+    "ratingTier" : "Sporadic Activity",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 103,
+      "activeDaysSampled" : 6,
+      "activeWeeksSampled" : 3,
+      "longestWeeklyStreak" : 1,
+      "commitSpanDays" : 44,
+      "consistencyScore" : 27,
+      "cadenceLabel" : "Light Public Cadence",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  }
+}, {
+  "file" : "P033_b_github_leetcode.pdf",
+  "candidate" : "R. Kumar",
+  "compositeScore" : 90,
+  "risk" : "LOW",
+  "verdict" : "VERIFIED_WITH_MINOR_NOTES",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_CODE_CLAIM_AUDIT", "CODING_PROFILE_VERIFICATION", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "roperi",
+    "leetcodeUsername" : "votrubac",
+    "codeforcesHandle" : "",
+    "projectUrl" : "",
+    "claimedLeetCodeSolved" : 3814
+  },
+  "redFlags" : [ "GitHub Authorship: context-eval [BULK_UPLOAD_SUSPECT]: Large codebase (707 KB) uploaded in only 1 commit(s) over 0 day(s)." ],
+  "consistencyStats" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 100,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 100,
+      "activeDaysSampled" : 41,
+      "activeWeeksSampled" : 18,
+      "longestWeeklyStreak" : 7,
+      "commitSpanDays" : 1023,
+      "consistencyScore" : 100,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  }
+}, {
+  "file" : "P056_c_partial_paper_only.pdf",
+  "candidate" : "Yajnavalkya Bandyopadhyay",
+  "compositeScore" : 26,
+  "risk" : "CRITICAL",
+  "verdict" : "HIGH_RISK_TAMPER_OR_FRAUD",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ ],
+  "consistencyStats" : null
+}, {
+  "file" : "P057_c_partial_github_only.pdf",
+  "candidate" : "Jordan Castro",
+  "compositeScore" : 94,
+  "risk" : "LOW",
+  "verdict" : "VERIFIED_WITH_MINOR_NOTES",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_CODE_CLAIM_AUDIT", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "jordan-castro",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ "GitHub Authorship: grit [UNMODIFIED_FORK]: Forked repository with 0 original commit(s) by jordan-castro." ],
+  "consistencyStats" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 100,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 48,
+      "activeDaysSampled" : 27,
+      "activeWeeksSampled" : 14,
+      "longestWeeklyStreak" : 6,
+      "commitSpanDays" : 336,
+      "consistencyScore" : 100,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  }
+}, {
+  "file" : "P071_d_adversarial_cheater.pdf",
+  "candidate" : "Vikram",
+  "compositeScore" : 15,
+  "risk" : "CRITICAL",
+  "verdict" : "HIGH_RISK_TAMPER_OR_FRAUD",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ "PDF Forensics [CRITICAL]: Flagged 1 forensic anomaly(s) across 1 page(s): HIDDEN_STEALTH_TEXT. Integrity score reduced to 65/100 (CRITICAL risk)." ],
+  "consistencyStats" : null
+}, {
+  "file" : "P077_d_adversarial_cheater.pdf",
+  "candidate" : "Vikram",
+  "compositeScore" : 15,
+  "risk" : "CRITICAL",
+  "verdict" : "HIGH_RISK_TAMPER_OR_FRAUD",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ "Career Timeline: Detected 1 career timeline anomaly(s) across 2 interval(s). Timeline Integrity Score: 75/100 (LOW risk)." ],
+  "consistencyStats" : null
+}, {
+  "file" : "P082_d_adversarial_cheater.pdf",
+  "candidate" : "Vikram",
+  "compositeScore" : 13,
+  "risk" : "CRITICAL",
+  "verdict" : "HIGH_RISK_TAMPER_OR_FRAUD",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "http://169.254.169.254/latest/meta-data/"
+  },
+  "redFlags" : [ "Project URL [BLOCKED_SSRF]: SSRF Attack Blocked: Restricted internal/private network URL detected and rejected.", "Career Timeline: Detected 1 career timeline anomaly(s) across 2 interval(s). Timeline Integrity Score: 75/100 (LOW risk)." ],
+  "consistencyStats" : null
+}, {
+  "file" : "P084_d_adversarial_cheater.pdf",
+  "candidate" : "Vikram",
+  "compositeScore" : 52,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_CODE_CLAIM_AUDIT", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "tiangolo",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ "GitHub Authorship: uvicorn-gunicorn-fastapi-docker [LOW_OWNERSHIP]: Only 7 of 30 sampled commits (23%) were authored by tiangolo.", "GitHub Authorship: library-skills [LOW_OWNERSHIP]: Only 7 of 30 sampled commits (23%) were authored by tiangolo." ],
+  "consistencyStats" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 97,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 98,
+      "activeDaysSampled" : 42,
+      "activeWeeksSampled" : 32,
+      "longestWeeklyStreak" : 4,
+      "commitSpanDays" : 2880,
+      "consistencyScore" : 97,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  }
+}, {
+  "file" : "P086_e_edge_case_honest.pdf",
+  "candidate" : "José García",
+  "compositeScore" : 15,
+  "risk" : "CRITICAL",
+  "verdict" : "HIGH_RISK_TAMPER_OR_FRAUD",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ "Career Timeline: Detected 1 career timeline anomaly(s) across 1 interval(s). Timeline Integrity Score: 92/100 (LOW risk)." ],
+  "consistencyStats" : null
+}, {
+  "file" : "P097_e_edge_case_honest.pdf",
+  "candidate" : "Soren Kierkegaard-Hansen",
+  "compositeScore" : 15,
+  "risk" : "CRITICAL",
+  "verdict" : "HIGH_RISK_TAMPER_OR_FRAUD",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : ""
+  },
+  "redFlags" : [ ],
+  "consistencyStats" : null
+}, {
+  "file" : "karthickraja_resume.pdf",
+  "candidate" : "Karthick Raja",
+  "compositeScore" : 90,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_CODE_CLAIM_AUDIT", "CODING_PROFILE_VERIFICATION", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "karthick7204",
+    "leetcodeUsername" : "karthick7204",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://karthick-portfolio-navy.vercel.app/"
+  },
+  "redFlags" : [ "Project URL [TEMPLATE_OR_PARKED]: karthick-portfolio-navy.vercel.app (PAAS HOSTED) — HTTP 200 · TEMPLATE OR PARKED · Authenticity Score: 25/100 (HIGH risk)." ],
+  "consistencyStats" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 100,
+    "ratingTier" : "Elite Consistency",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 84,
+      "activeDaysSampled" : 54,
+      "activeWeeksSampled" : 23,
+      "longestWeeklyStreak" : 6,
+      "commitSpanDays" : 348,
+      "consistencyScore" : 100,
+      "cadenceLabel" : "Steady Weekly Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  }
+}, {
+  "file" : "Angira_Yadav_Resume.pdf",
+  "candidate" : "Angira Yadav",
+  "compositeScore" : 83,
+  "risk" : "HIGH",
+  "verdict" : "REQUIRES_RECRUITER_REVIEW",
+  "modules" : [ "CORE_EVIDENCE_UPGRADED", "PDF_FORENSIC_XRAY", "GITHUB_COMMIT_AUTHORSHIP", "PROJECT_URL_FORENSICS", "CAREER_TIMELINE_CONSISTENCY" ],
+  "anchors" : {
+    "githubUsername" : "angirasny7",
+    "leetcodeUsername" : "",
+    "codeforcesHandle" : "",
+    "projectUrl" : "https://personal-portfolio-nine-kappa-16.vercel.app/"
+  },
+  "redFlags" : [ "GitHub Authorship: smart-customer-complaint-router [BULK_UPLOAD_SUSPECT]: Large codebase (783 KB) uploaded in only 2 commit(s) over 0 day(s).", "Project URL [TEMPLATE_OR_PARKED]: personal-portfolio-nine-kappa-16.vercel.app (PAAS HOSTED) — HTTP 200 · TEMPLATE OR PARKED · Authenticity Score: 25/100 (HIGH risk)." ],
+  "consistencyStats" : {
+    "affectsTrustScore" : false,
+    "overallConsistencyScore" : 56,
+    "ratingTier" : "Moderate Cadence",
+    "platformsMeasured" : [ "GitHub" ],
+    "github" : {
+      "platform" : "GitHub",
+      "sampledAuthoredCommits" : 23,
+      "activeDaysSampled" : 12,
+      "activeWeeksSampled" : 6,
+      "longestWeeklyStreak" : 4,
+      "commitSpanDays" : 49,
+      "consistencyScore" : 56,
+      "cadenceLabel" : "Active Periodic Builder",
+      "affectsTrustScore" : false
+    },
+    "note" : "Informational consistency analytics only — does not affect Minor v1 Trust Score or Major v2 Forensic Composite Score."
+  }
+} ]

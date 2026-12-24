@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*.log
+generated_pdfs/*.pdf
+!generated_pdfs/.gitkeep
+runs/tmp_*

@@ -1,0 +1,48 @@
+name: Daily MongoDB Job Catalog Refresh (Render Wake-Up)
+
+on:
+  schedule:
+    # Runs every day at 02:55 UTC (08:25 IST) from this repo's default 'main' branch,
+    # independent of human visitors. Wakes up Render Free Tier so Resume Validator's
+    # stale-refresh (>20h) and 03:00 UTC multi-source job harvest + expiry cleanup run daily.
+    - cron: "55 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  wake-and-refresh-jobs:
+    name: Wake Render Backend & Verify MongoDB Refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Wake Render backend (handles Free-Tier cold start up to 2 min)
+        run: |
+          BACKEND_URL="https://resume-validator-backend.onrender.com"
+          echo "Pinging ${BACKEND_URL}/api/v1/health to wake Render backend..."
+          for i in $(seq 1 18); do
+            STATUS=$(curl -sS -o /tmp/health.json -w "%{http_code}" --max-time 15 "${BACKEND_URL}/api/v1/health" || echo "000")
+            echo "Attempt ${i}: HTTP ${STATUS}"
+            if [ "${STATUS}" = "200" ]; then
+              cat /tmp/health.json
+              echo ""
+              break
+            fi
+            sleep 8
+          done
+          if [ "${STATUS}" != "200" ]; then
+            echo "Backend did not respond with HTTP 200 after retries (last=${STATUS})"
+            exit 1
+          fi
+
+      - name: Wait for background MongoDB job sync & verify readiness
+        run: |
+          BACKEND_URL="https://resume-validator-backend.onrender.com"
+          echo "Waiting 45s while virtual thread refreshes Greenhouse/Remotive/Arbeitnow/Jobicy/HN + purges expired jobs..."
+          sleep 45
+          READY_STATUS=$(curl -sS -o /tmp/ready.json -w "%{http_code}" --max-time 20 "${BACKEND_URL}/api/v1/health/ready" || echo "000")
+          echo "Readiness HTTP ${READY_STATUS}:"
+          cat /tmp/ready.json || true
+          echo ""
+          if [ "${READY_STATUS}" != "200" ] && [ "${READY_STATUS}" != "503" ]; then
+            echo "Unexpected readiness HTTP status: ${READY_STATUS}"
+            exit 1
+          fi
